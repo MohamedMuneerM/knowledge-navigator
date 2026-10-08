@@ -1,0 +1,63 @@
+{
+  "id": "py-human-factors-engineering-psychology",
+  "name": "Human Factors & Engineering Psychology",
+  "category": "Applied Psychology",
+  "level": 3,
+  "priority": "advanced",
+  "summary": "Applying knowledge of perception, cognition and error to design safer, easier-to-use systems, from cockpits to medical devices and software.",
+  "prerequisites": [
+    "py-cognitive-psychology",
+    "py-sensation-perception"
+  ],
+  "related": [
+    "cs-hci",
+    "cs-ux-design",
+    "ai-human-robot-interaction-hri"
+  ],
+  "topics": [
+    {
+      "id": "py-human-factors-engineering-psychology-1",
+      "name": "Human factors and ergonomics: scope and history"
+    },
+    {
+      "id": "py-human-factors-engineering-psychology-2",
+      "name": "Human information processing in system design"
+    },
+    {
+      "id": "py-human-factors-engineering-psychology-3",
+      "name": "Displays and controls design"
+    },
+    {
+      "id": "py-human-factors-engineering-psychology-4",
+      "name": "Mental workload measurement"
+    },
+    {
+      "id": "py-human-factors-engineering-psychology-5",
+      "name": "Situation awareness"
+    },
+    {
+      "id": "py-human-factors-engineering-psychology-6",
+      "name": "Human error: Reason's Swiss cheese model and error taxonomies"
+    },
+    {
+      "id": "py-human-factors-engineering-psychology-7",
+      "name": "Automation, trust and complacency"
+    },
+    {
+      "id": "py-human-factors-engineering-psychology-8",
+      "name": "Fatigue, shift work and performance"
+    },
+    {
+      "id": "py-human-factors-engineering-psychology-9",
+      "name": "Usability testing and user-centred design"
+    },
+    {
+      "id": "py-human-factors-engineering-psychology-10",
+      "name": "Aviation, driving and healthcare safety"
+    },
+    {
+      "id": "py-human-factors-engineering-psychology-11",
+      "name": "Human-AI teaming"
+    }
+  ]
+}

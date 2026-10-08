@@ -1,11 +1,11 @@
 # Knowledge Navigator
 
-An open map of STEM that tells you what to learn, and in what order.
+An open map that tells you what to learn, and in what order.
 
-Pick a goal, such as understanding the cosmos, building rockets or becoming a robotics engineer, or
-pick any single topic. Knowledge Navigator shows everything you need to learn first, across maths,
-physics, chemistry, biology, computer science and engineering, in an order where each step builds on
-the ones before it.
+Pick a goal, such as understanding the cosmos, becoming a robotics engineer, looking after your
+mental wellness or starting a company, or pick any single topic. Knowledge Navigator shows
+everything you need to learn first, across science, engineering, psychology, health, business and
+more, in an order where each step builds on the ones before it.
 
 **[Open the app](https://mohamedmuneerm.github.io/knowledge-navigator/)**. It's free, there's no
 sign-up, and your progress stays in your browser.
@@ -14,16 +14,19 @@ sign-up, and your progress stays in your browser.
 
 ## What's inside
 
-11 disciplines, 1,432 chapters, 14,439 topics, 2,430 prerequisite links and 13 roadmaps.
+16 disciplines, 1,866 chapters, 20,634 topics, 3,049 prerequisite links and 22 roadmaps.
 
 The disciplines are Mathematics, Physics, Chemistry, Biology, Earth & Environmental Science,
 Computer Science, Electrical & Electronics Engineering, AI, Machine Learning & Robotics, Mechanical
-Engineering, Materials Science & Engineering, and Aerospace Engineering.
+Engineering, Materials Science & Engineering, Aerospace Engineering, Psychology, Health, Fitness &
+Nutrition, Beauty & Personal Care, Business & Management, and Marketing & Sales.
 
 The roadmaps are Cosmos & Space Science, Rocket Science & Spaceflight, Astrobiology, Robotics
 Engineer, Iron Man: Build a Powered Exosuit, Electrical & Electronics Engineer, Embedded & IoT
 Engineer, Computer Engineer, Software Engineer, AI / ML Engineer, Data Scientist, Quantum Computing,
-and Theoretical Physicist.
+Theoretical Physicist, Mental Wellness, Physical Fitness & Wellness, Beauty & Self-Care,
+Whole-Person Wellbeing: Body, Mind & Soul, Psychologist, Understanding People: Behaviour, Mind &
+Influence, Startup Founder, Business Fundamentals: The MBA Core, and Digital Marketer & Growth.
 
 Each chapter has a level from 1 (high-school background is enough) to 5 (research frontier), a
 topic checklist that reads like a university course syllabus, and its direct prerequisites. Those
@@ -49,10 +52,16 @@ needs thermodynamics, and thermodynamics needs calculus.
 The map started as one person's study notes. Each discipline was then checked against its standard
 classification and against real curricula: MSC2020 for maths, APS PhySH for physics, ACM/IEEE CS2023
 for computer science, the ACS and RSC guidelines for chemistry, the ABET and NCEES specifications for
-engineering, the NASA Technology Taxonomy, and course lists from MIT, Cambridge, Stanford and others.
+engineering, the NASA Technology Taxonomy, the APA and BPS standards for psychology, the ACSM and
+NSCA certifications and dietetics competencies for health, cosmetic-science and esthetics curricula
+for beauty, AACSB standards and MBA core curricula for business, the CIM and AMA syllabi for
+marketing, and course lists from MIT, Cambridge, Stanford and others.
 Gaps found that way were filled. The curation was done with heavy AI assistance. Every discipline has
 an audit report that lists its sources and decisions: see [`docs/AUDIT.md`](docs/AUDIT.md) and
 [`docs/audit/`](docs/audit/).
+
+The health, psychology and beauty chapters are for learning. They are not medical, psychological
+or dermatological advice, and they point to a professional where one is needed.
 
 The aim is to cover what a strong degree plus graduate coursework covers. It doesn't try to list
 every niche research topic, and levels and prerequisites are judgement calls. If you know a field
@@ -87,7 +96,7 @@ describes the format.
 ## Ideas for what's next
 
 - Free learning resources (courses, books, videos) for every chapter. This is the biggest gap.
-- More disciplines: civil, chemical and biomedical engineering, and statistics.
+- More disciplines: civil, chemical and biomedical engineering, statistics, economics and philosophy.
 - More roadmaps. Open an issue with yours.
 - An interactive view of the prerequisite graph.
 - Translations.

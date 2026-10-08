@@ -1,0 +1,24 @@
+{
+  "id": "health",
+  "name": "Health, Fitness & Nutrition",
+  "icon": "💪",
+  "color": "#22d3ee",
+  "prefix": "hf",
+  "description": "The science and practice of physical wellbeing: nutrition, exercise and training, sleep and recovery, injury prevention, preventive health and lifestyle medicine, health across the life course, and public health.",
+  "categories": [
+    "Foundations of Health & Wellness",
+    "Nutrition Science",
+    "Applied Nutrition & Dietetics",
+    "Exercise Science",
+    "Fitness Training & Programme Design",
+    "Sports Performance & Conditioning",
+    "Sleep, Recovery & Stress",
+    "Injury Prevention, Posture & Rehabilitation",
+    "Preventive Health & Lifestyle Medicine",
+    "Life Stages & Hormonal Health",
+    "Health Behaviour, Coaching & Digital Health",
+    "Public & Global Health",
+    "Complementary & Integrative Health",
+    "Professional Practice & Careers"
+  ]
+}

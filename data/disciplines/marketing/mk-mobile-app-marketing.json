@@ -1,0 +1,65 @@
+{
+  "id": "mk-mobile-app-marketing",
+  "name": "Mobile & App Marketing",
+  "category": "Digital Marketing",
+  "level": 3,
+  "priority": "advanced",
+  "summary": "Marketing on mobile devices and growing apps: app store optimisation, install campaigns, engagement and measurement under privacy limits.",
+  "prerequisites": [
+    "mk-paid-social-advertising",
+    "mk-web-product-analytics"
+  ],
+  "related": [
+    "cs-mobile-development"
+  ],
+  "topics": [
+    {
+      "id": "mk-mobile-app-marketing-1",
+      "name": "Mobile behaviour and mobile-first design"
+    },
+    {
+      "id": "mk-mobile-app-marketing-2",
+      "name": "App business models and monetisation"
+    },
+    {
+      "id": "mk-mobile-app-marketing-3",
+      "name": "App store optimisation"
+    },
+    {
+      "id": "mk-mobile-app-marketing-4",
+      "name": "User acquisition campaigns"
+    },
+    {
+      "id": "mk-mobile-app-marketing-5",
+      "name": "Mobile measurement partners and attribution"
+    },
+    {
+      "id": "mk-mobile-app-marketing-6",
+      "name": "Platform privacy frameworks (for example App Tracking Transparency, SKAdNetwork)"
+    },
+    {
+      "id": "mk-mobile-app-marketing-7",
+      "name": "Onboarding and activation"
+    },
+    {
+      "id": "mk-mobile-app-marketing-8",
+      "name": "Push notifications and in-app messaging"
+    },
+    {
+      "id": "mk-mobile-app-marketing-9",
+      "name": "Retention cohorts and engagement loops"
+    },
+    {
+      "id": "mk-mobile-app-marketing-10",
+      "name": "Deep linking"
+    },
+    {
+      "id": "mk-mobile-app-marketing-11",
+      "name": "Location-based and proximity marketing"
+    },
+    {
+      "id": "mk-mobile-app-marketing-12",
+      "name": "Mobile ad fraud"
+    }
+  ]
+}

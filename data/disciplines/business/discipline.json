@@ -1,0 +1,22 @@
+{
+  "id": "business",
+  "name": "Business & Management",
+  "icon": "💼",
+  "color": "#94a3b8",
+  "prefix": "bu",
+  "description": "How organisations are started, financed, run and grown: economics for managers, accounting and finance, strategy, operations, people and leadership, entrepreneurship and startups, law, data and technology, to MBA depth.",
+  "categories": [
+    "Foundations of Business",
+    "Economics for Business",
+    "Accounting, Audit & Tax",
+    "Finance & Investment",
+    "Strategy & Global Business",
+    "Operations, Supply Chain & Projects",
+    "People, Organisations & Leadership",
+    "Entrepreneurship & Startups",
+    "Analytics & Decision Sciences",
+    "Technology & Digital Business",
+    "Law, Governance, Ethics & Sustainability",
+    "Sectors, Careers & Professional Practice"
+  ]
+}

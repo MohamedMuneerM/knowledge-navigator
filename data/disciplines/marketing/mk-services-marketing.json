@@ -1,0 +1,64 @@
+{
+  "id": "mk-services-marketing",
+  "name": "Services Marketing",
+  "category": "Product, Price & Place",
+  "level": 2,
+  "priority": "important",
+  "summary": "Marketing intangible offers, where people, processes and the service encounter are the product.",
+  "prerequisites": [
+    "mk-consumer-behavior"
+  ],
+  "related": [
+    "mk-customer-experience-management"
+  ],
+  "topics": [
+    {
+      "id": "mk-services-marketing-1",
+      "name": "Characteristics of services: intangibility, inseparability, variability, perishability"
+    },
+    {
+      "id": "mk-services-marketing-2",
+      "name": "The extended marketing mix: people, process, physical evidence"
+    },
+    {
+      "id": "mk-services-marketing-3",
+      "name": "Customer expectations and the zone of tolerance"
+    },
+    {
+      "id": "mk-services-marketing-4",
+      "name": "The gaps model of service quality"
+    },
+    {
+      "id": "mk-services-marketing-5",
+      "name": "SERVQUAL and measuring service quality"
+    },
+    {
+      "id": "mk-services-marketing-6",
+      "name": "The service encounter and service scripts"
+    },
+    {
+      "id": "mk-services-marketing-7",
+      "name": "Managing demand and capacity"
+    },
+    {
+      "id": "mk-services-marketing-8",
+      "name": "Servicescapes and physical evidence"
+    },
+    {
+      "id": "mk-services-marketing-9",
+      "name": "Service employees and internal marketing"
+    },
+    {
+      "id": "mk-services-marketing-10",
+      "name": "Service failure and recovery"
+    },
+    {
+      "id": "mk-services-marketing-11",
+      "name": "Pricing services"
+    },
+    {
+      "id": "mk-services-marketing-12",
+      "name": "Service-dominant logic and co-creation"
+    }
+  ]
+}

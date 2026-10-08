@@ -1,0 +1,66 @@
+{
+  "id": "bu-mergers-acquisitions",
+  "name": "Mergers, Acquisitions & Restructuring",
+  "category": "Finance & Investment",
+  "level": 4,
+  "priority": "advanced",
+  "summary": "Why and how companies buy, merge with, sell or restructure businesses, and why many deals fail.",
+  "prerequisites": [
+    "bu-valuation",
+    "bu-corporate-strategy"
+  ],
+  "related": [
+    "bu-competition-regulatory-law",
+    "bu-corporate-governance"
+  ],
+  "topics": [
+    {
+      "id": "bu-mergers-acquisitions-1",
+      "name": "Motives for M&A and the evidence on value creation"
+    },
+    {
+      "id": "bu-mergers-acquisitions-2",
+      "name": "Types of deals: mergers, acquisitions, divestitures, spin-offs and carve-outs"
+    },
+    {
+      "id": "bu-mergers-acquisitions-3",
+      "name": "The deal process: targeting, approach, negotiation and closing"
+    },
+    {
+      "id": "bu-mergers-acquisitions-4",
+      "name": "Valuing synergies and setting the bid"
+    },
+    {
+      "id": "bu-mergers-acquisitions-5",
+      "name": "Deal structuring: cash vs stock, earn-outs and asset vs share deals"
+    },
+    {
+      "id": "bu-mergers-acquisitions-6",
+      "name": "Financing acquisitions"
+    },
+    {
+      "id": "bu-mergers-acquisitions-7",
+      "name": "Takeover regulation, defences and hostile bids"
+    },
+    {
+      "id": "bu-mergers-acquisitions-8",
+      "name": "Antitrust review and merger control"
+    },
+    {
+      "id": "bu-mergers-acquisitions-9",
+      "name": "Due diligence and representations and warranties"
+    },
+    {
+      "id": "bu-mergers-acquisitions-10",
+      "name": "Post-merger integration and culture"
+    },
+    {
+      "id": "bu-mergers-acquisitions-11",
+      "name": "Financial distress, restructuring and insolvency regimes (Chapter 11, UK administration, India IBC)"
+    },
+    {
+      "id": "bu-mergers-acquisitions-12",
+      "name": "Shareholder activism and corporate restructuring"
+    }
+  ]
+}

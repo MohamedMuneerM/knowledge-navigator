@@ -1,0 +1,83 @@
+{
+  "id": "bu-managerial-cost-accounting",
+  "name": "Managerial & Cost Accounting",
+  "category": "Accounting, Audit & Tax",
+  "level": 2,
+  "priority": "core",
+  "summary": "Using cost and performance information inside the firm for pricing, budgeting, planning and control.",
+  "prerequisites": [
+    "bu-financial-accounting"
+  ],
+  "related": [
+    "bu-performance-management-control",
+    "bu-operations-management"
+  ],
+  "topics": [
+    {
+      "id": "bu-managerial-cost-accounting-1",
+      "name": "Cost concepts: direct, indirect, fixed, variable, sunk and opportunity costs"
+    },
+    {
+      "id": "bu-managerial-cost-accounting-2",
+      "name": "Cost behaviour and cost estimation"
+    },
+    {
+      "id": "bu-managerial-cost-accounting-3",
+      "name": "Cost-volume-profit analysis and operating leverage"
+    },
+    {
+      "id": "bu-managerial-cost-accounting-4",
+      "name": "Job costing and process costing"
+    },
+    {
+      "id": "bu-managerial-cost-accounting-5",
+      "name": "Overhead allocation and its distortions"
+    },
+    {
+      "id": "bu-managerial-cost-accounting-6",
+      "name": "Activity-based costing and activity-based management"
+    },
+    {
+      "id": "bu-managerial-cost-accounting-7",
+      "name": "Absorption vs variable costing"
+    },
+    {
+      "id": "bu-managerial-cost-accounting-8",
+      "name": "Relevant costing for decisions",
+      "sub": [
+        {
+          "id": "bu-managerial-cost-accounting-8-1",
+          "name": "Make or buy"
+        },
+        {
+          "id": "bu-managerial-cost-accounting-8-2",
+          "name": "Special orders and pricing"
+        },
+        {
+          "id": "bu-managerial-cost-accounting-8-3",
+          "name": "Dropping products or segments"
+        },
+        {
+          "id": "bu-managerial-cost-accounting-8-4",
+          "name": "Constrained resources"
+        }
+      ]
+    },
+    {
+      "id": "bu-managerial-cost-accounting-9",
+      "name": "Budgeting: master budget, cash budget and flexible budgets"
+    },
+    {
+      "id": "bu-managerial-cost-accounting-10",
+      "name": "Standard costing and variance analysis"
+    },
+    {
+      "id": "bu-managerial-cost-accounting-11",
+      "name": "Target costing, life-cycle costing and kaizen costing"
+    },
+    {
+      "id": "bu-managerial-cost-accounting-12",
+      "name": "Customer and product profitability analysis"
+    }
+  ]
+}

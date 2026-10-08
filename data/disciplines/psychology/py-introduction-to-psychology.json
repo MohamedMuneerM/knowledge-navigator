@@ -1,0 +1,85 @@
+{
+  "id": "py-introduction-to-psychology",
+  "name": "Introduction to Psychology",
+  "category": "Foundations of Psychology",
+  "level": 1,
+  "priority": "core",
+  "summary": "A first tour of the science of mind and behaviour: its methods, its main fields and what it can and cannot tell us about ourselves.",
+  "prerequisites": [],
+  "related": [
+    "bi-introductory-biology",
+    "bi-cognitive-neuroscience"
+  ],
+  "topics": [
+    {
+      "id": "py-introduction-to-psychology-1",
+      "name": "What psychology is",
+      "sub": [
+        {
+          "id": "py-introduction-to-psychology-1-1",
+          "name": "Definitions: mind, behaviour and mental processes"
+        },
+        {
+          "id": "py-introduction-to-psychology-1-2",
+          "name": "Psychology vs psychiatry, counselling and neuroscience"
+        },
+        {
+          "id": "py-introduction-to-psychology-1-3",
+          "name": "Common myths about psychology"
+        }
+      ]
+    },
+    {
+      "id": "py-introduction-to-psychology-2",
+      "name": "Levels of analysis: the biopsychosocial approach"
+    },
+    {
+      "id": "py-introduction-to-psychology-3",
+      "name": "Psychology's integrative themes: evidence, individual differences, culture and diversity"
+    },
+    {
+      "id": "py-introduction-to-psychology-4",
+      "name": "How psychologists find things out: experiments, correlations, case studies and surveys"
+    },
+    {
+      "id": "py-introduction-to-psychology-5",
+      "name": "The brain and nervous system in brief"
+    },
+    {
+      "id": "py-introduction-to-psychology-6",
+      "name": "Sensation, perception and consciousness in brief"
+    },
+    {
+      "id": "py-introduction-to-psychology-7",
+      "name": "Learning, memory and thinking in brief"
+    },
+    {
+      "id": "py-introduction-to-psychology-8",
+      "name": "Emotion, motivation and stress in brief"
+    },
+    {
+      "id": "py-introduction-to-psychology-9",
+      "name": "Development across the lifespan in brief"
+    },
+    {
+      "id": "py-introduction-to-psychology-10",
+      "name": "Personality, intelligence and individual differences in brief"
+    },
+    {
+      "id": "py-introduction-to-psychology-11",
+      "name": "Social behaviour: how other people shape us"
+    },
+    {
+      "id": "py-introduction-to-psychology-12",
+      "name": "Mental health, psychological disorders and treatment in brief"
+    },
+    {
+      "id": "py-introduction-to-psychology-13",
+      "name": "Applied fields and careers: clinical, counselling, educational, occupational, forensic, health and sport"
+    },
+    {
+      "id": "py-introduction-to-psychology-14",
+      "name": "Applying psychology to your own life: study, wellbeing and relationships"
+    }
+  ]
+}

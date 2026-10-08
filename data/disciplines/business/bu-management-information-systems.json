@@ -1,0 +1,65 @@
+{
+  "id": "bu-management-information-systems",
+  "name": "Management Information Systems",
+  "category": "Technology & Digital Business",
+  "level": 2,
+  "priority": "core",
+  "summary": "How organisations use information systems and technology to run operations, support decisions and compete.",
+  "prerequisites": [
+    "bu-introduction-to-business"
+  ],
+  "related": [
+    "cs-databases",
+    "cs-cloud-computing"
+  ],
+  "topics": [
+    {
+      "id": "bu-management-information-systems-1",
+      "name": "Information systems in organisations: people, process, data and technology"
+    },
+    {
+      "id": "bu-management-information-systems-2",
+      "name": "Hardware, software, networks and the cloud for managers"
+    },
+    {
+      "id": "bu-management-information-systems-3",
+      "name": "Databases and data management basics"
+    },
+    {
+      "id": "bu-management-information-systems-4",
+      "name": "Enterprise systems: ERP, CRM and supply chain systems"
+    },
+    {
+      "id": "bu-management-information-systems-5",
+      "name": "Business process management and workflow automation"
+    },
+    {
+      "id": "bu-management-information-systems-6",
+      "name": "Business intelligence and decision support"
+    },
+    {
+      "id": "bu-management-information-systems-7",
+      "name": "Systems development: requirements, build vs buy and SaaS selection"
+    },
+    {
+      "id": "bu-management-information-systems-8",
+      "name": "Agile delivery and working with IT teams"
+    },
+    {
+      "id": "bu-management-information-systems-9",
+      "name": "IT governance, budgeting and vendor management"
+    },
+    {
+      "id": "bu-management-information-systems-10",
+      "name": "Information security and privacy basics"
+    },
+    {
+      "id": "bu-management-information-systems-11",
+      "name": "Ethical and social issues in information systems"
+    },
+    {
+      "id": "bu-management-information-systems-12",
+      "name": "Emerging technologies: AI, IoT, blockchain and automation"
+    }
+  ]
+}

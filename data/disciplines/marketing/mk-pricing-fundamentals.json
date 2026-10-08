@@ -1,0 +1,69 @@
+{
+  "id": "mk-pricing-fundamentals",
+  "name": "Pricing Fundamentals",
+  "category": "Product, Price & Place",
+  "level": 2,
+  "priority": "core",
+  "summary": "How to set and change prices using costs, customer value and competition, and how buyers perceive prices.",
+  "prerequisites": [
+    "mk-marketing-maths-metrics",
+    "mk-consumer-behavior"
+  ],
+  "related": [
+    "bu-microeconomics-for-business"
+  ],
+  "topics": [
+    {
+      "id": "mk-pricing-fundamentals-1",
+      "name": "Price, value and profit: why pricing is the strongest lever"
+    },
+    {
+      "id": "mk-pricing-fundamentals-2",
+      "name": "Demand and price elasticity in plain terms"
+    },
+    {
+      "id": "mk-pricing-fundamentals-3",
+      "name": "Cost-based pricing and its traps"
+    },
+    {
+      "id": "mk-pricing-fundamentals-4",
+      "name": "Competition-based pricing"
+    },
+    {
+      "id": "mk-pricing-fundamentals-5",
+      "name": "Value-based pricing and economic value to the customer"
+    },
+    {
+      "id": "mk-pricing-fundamentals-6",
+      "name": "Price perception: reference prices, odd pricing and price-quality inference"
+    },
+    {
+      "id": "mk-pricing-fundamentals-7",
+      "name": "Pricing new products: skimming and penetration"
+    },
+    {
+      "id": "mk-pricing-fundamentals-8",
+      "name": "Product-line, bundle and optional-product pricing"
+    },
+    {
+      "id": "mk-pricing-fundamentals-9",
+      "name": "Discounts, allowances and promotional pricing"
+    },
+    {
+      "id": "mk-pricing-fundamentals-10",
+      "name": "Subscription and freemium pricing basics"
+    },
+    {
+      "id": "mk-pricing-fundamentals-11",
+      "name": "Price changes: initiating and responding"
+    },
+    {
+      "id": "mk-pricing-fundamentals-12",
+      "name": "Price fairness and customer trust"
+    },
+    {
+      "id": "mk-pricing-fundamentals-13",
+      "name": "Legal limits on pricing"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "id": "bu-derivatives-risk-management",
+  "name": "Derivatives & Financial Risk Management",
+  "category": "Finance & Investment",
+  "level": 4,
+  "priority": "advanced",
+  "summary": "How forwards, futures, options and swaps work and how firms use them to manage price, currency and rate risk.",
+  "prerequisites": [
+    "bu-investments-portfolio-management"
+  ],
+  "related": [
+    "ma-financial-mathematics",
+    "ma-stochastic-calculus",
+    "bu-risk-management"
+  ],
+  "topics": [
+    {
+      "id": "bu-derivatives-risk-management-1",
+      "name": "Derivative markets, exchanges and OTC trading"
+    },
+    {
+      "id": "bu-derivatives-risk-management-2",
+      "name": "Forwards and futures: pricing by no-arbitrage"
+    },
+    {
+      "id": "bu-derivatives-risk-management-3",
+      "name": "Hedging with futures: basis risk and hedge ratios"
+    },
+    {
+      "id": "bu-derivatives-risk-management-4",
+      "name": "Interest rate and currency swaps"
+    },
+    {
+      "id": "bu-derivatives-risk-management-5",
+      "name": "Options: payoffs, strategies and put-call parity"
+    },
+    {
+      "id": "bu-derivatives-risk-management-6",
+      "name": "Binomial option pricing"
+    },
+    {
+      "id": "bu-derivatives-risk-management-7",
+      "name": "The Black-Scholes model: intuition and inputs"
+    },
+    {
+      "id": "bu-derivatives-risk-management-8",
+      "name": "The Greeks and dynamic hedging"
+    },
+    {
+      "id": "bu-derivatives-risk-management-9",
+      "name": "Real options and embedded options in corporate contracts"
+    },
+    {
+      "id": "bu-derivatives-risk-management-10",
+      "name": "Corporate hedging policy: when and why to hedge"
+    },
+    {
+      "id": "bu-derivatives-risk-management-11",
+      "name": "Value at risk, stress testing and risk limits"
+    },
+    {
+      "id": "bu-derivatives-risk-management-12",
+      "name": "Derivative disasters and lessons (Barings, LTCM, AIG)"
+    }
+  ]
+}

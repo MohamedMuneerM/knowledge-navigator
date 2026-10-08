@@ -4,9 +4,9 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Knowledge Navigator</title>
-<meta name="description" content="An open map of STEM: 11 disciplines, 1,400+ chapters with prerequisites, and goal roadmaps from the cosmos to rocket science and robotics.">
-<meta property="og:title" content="Knowledge Navigator: an open map of STEM">
-<meta property="og:description" content="Pick a goal or any topic and see exactly what to learn first, across maths, physics, chemistry, biology, CS and engineering.">
+<meta name="description" content="An open learning map: 16 disciplines, 1,800+ chapters with prerequisites, and goal roadmaps from rocket science and robotics to mental wellness, fitness and starting a company.">
+<meta property="og:title" content="Knowledge Navigator: an open map of what to learn, and in what order">
+<meta property="og:description" content="Pick a goal or any topic and see exactly what to learn first, across science, engineering, psychology, health, business and more.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧭</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -412,7 +412,7 @@ function viewHome() {
   const ready = all.filter(c => st(c.id) === 'not-started' && isReady(c) && (started || (c.level === 1 && c.priority === 'core'))).sort(cmp).slice(0, 12);
   const st_ = KB.stats || {};
   return `
-    <h1>Your STEM knowledge map</h1>
+    <h1>Your knowledge map</h1>
     <p class="lede">Every discipline is split into chapters, and each chapter lists what you need to know first, even when that's in another discipline. Follow a roadmap towards a goal, work through a discipline stage by stage, or open the path finder to see everything you need before any chapter.</p>
     <div class="stats">
       <div class="stat"><b>${KB.subjects.length}</b><span>disciplines</span></div>

@@ -1,0 +1,24 @@
+{
+  "id": "psychology",
+  "name": "Psychology",
+  "icon": "🧠",
+  "color": "#e879f9",
+  "prefix": "py",
+  "description": "The science of mind and behaviour, from brain and perception to thought, emotion, development, personality and social life, plus mental health, psychotherapy, wellbeing and applied psychology.",
+  "categories": [
+    "Foundations of Psychology",
+    "Research Methods, Statistics & Measurement",
+    "Biological Bases of Behaviour",
+    "Sensation, Perception & Consciousness",
+    "Learning, Memory & Cognition",
+    "Emotion & Motivation",
+    "Developmental Psychology",
+    "Personality & Individual Differences",
+    "Social Psychology & Behavioural Science",
+    "Mental Health & Psychopathology",
+    "Assessment, Psychotherapy & Counselling",
+    "Health, Wellbeing & Positive Psychology",
+    "Applied Psychology",
+    "History, Philosophy & Professional Ethics"
+  ]
+}

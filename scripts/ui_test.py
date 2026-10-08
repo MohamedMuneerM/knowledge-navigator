@@ -42,7 +42,8 @@ with sync_playwright() as p:
         page.on('pageerror', lambda e: errors.append(str(e)))
         page.on('console', lambda m: m.type == 'error' and errors.append(m.text))
 
-        for route in ['#/', '#/d/electronics', '#/r/rocket-science', '#/path/ph-general-relativity', '#/d/math']:
+        for route in ['#/', '#/d/electronics', '#/r/rocket-science', '#/path/ph-general-relativity', '#/d/math',
+                      '#/d/psychology', '#/r/startup-founder']:
             page.goto(BASE + route)
             page.wait_for_selector('#view .card, #view .item, #view h1')
             height = page.evaluate('document.documentElement.scrollHeight')

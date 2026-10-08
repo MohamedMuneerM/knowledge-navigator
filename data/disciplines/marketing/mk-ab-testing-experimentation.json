@@ -1,0 +1,68 @@
+{
+  "id": "mk-ab-testing-experimentation",
+  "name": "A/B Testing & Marketing Experimentation",
+  "category": "Growth & Analytics",
+  "level": 3,
+  "priority": "important",
+  "summary": "Designing, running and interpreting controlled experiments on websites, products, ads and emails.",
+  "prerequisites": [
+    "mk-web-product-analytics",
+    "bu-business-statistics-analytics"
+  ],
+  "related": [
+    "ma-experimental-design",
+    "ma-inferential-statistics",
+    "ai-ml-experimentation-evaluation",
+    "bu-experimentation-ab-testing"
+  ],
+  "topics": [
+    {
+      "id": "mk-ab-testing-experimentation-1",
+      "name": "Why experiments: correlation versus causation"
+    },
+    {
+      "id": "mk-ab-testing-experimentation-2",
+      "name": "Hypotheses, primary metrics and guardrail metrics"
+    },
+    {
+      "id": "mk-ab-testing-experimentation-3",
+      "name": "Randomisation units and sample ratio mismatch"
+    },
+    {
+      "id": "mk-ab-testing-experimentation-4",
+      "name": "Statistical significance, power and minimum detectable effect"
+    },
+    {
+      "id": "mk-ab-testing-experimentation-5",
+      "name": "Sample size and test duration"
+    },
+    {
+      "id": "mk-ab-testing-experimentation-6",
+      "name": "Peeking, multiple testing and false discoveries"
+    },
+    {
+      "id": "mk-ab-testing-experimentation-7",
+      "name": "Sequential and Bayesian approaches (overview)"
+    },
+    {
+      "id": "mk-ab-testing-experimentation-8",
+      "name": "Multivariate tests and multi-armed bandits"
+    },
+    {
+      "id": "mk-ab-testing-experimentation-9",
+      "name": "Novelty effects and long-term effects"
+    },
+    {
+      "id": "mk-ab-testing-experimentation-10",
+      "name": "Geo experiments and holdout groups"
+    },
+    {
+      "id": "mk-ab-testing-experimentation-11",
+      "name": "Building an experimentation programme and culture"
+    },
+    {
+      "id": "mk-ab-testing-experimentation-12",
+      "name": "Experimentation ethics"
+    }
+  ]
+}

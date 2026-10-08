@@ -1,0 +1,58 @@
+{
+  "id": "mk-neuromarketing-evidence",
+  "name": "Consumer Neuroscience & Neuromarketing: An Evidence Check",
+  "category": "Specialised Marketing",
+  "level": 4,
+  "priority": "advanced",
+  "summary": "What brain and body measures can and cannot tell marketers, judged against the scientific evidence.",
+  "prerequisites": [
+    "mk-persuasion-behavioral-economics",
+    "mk-marketing-research-analytics"
+  ],
+  "related": [
+    "bi-cognitive-neuroscience",
+    "py-affective-social-neuroscience"
+  ],
+  "topics": [
+    {
+      "id": "mk-neuromarketing-evidence-1",
+      "name": "From consumer psychology to consumer neuroscience"
+    },
+    {
+      "id": "mk-neuromarketing-evidence-2",
+      "name": "Brain basics for decision and reward"
+    },
+    {
+      "id": "mk-neuromarketing-evidence-3",
+      "name": "Measures: fMRI, EEG, eye tracking, facial coding, skin conductance, implicit tests"
+    },
+    {
+      "id": "mk-neuromarketing-evidence-4",
+      "name": "What academic consumer neuroscience has found"
+    },
+    {
+      "id": "mk-neuromarketing-evidence-5",
+      "name": "Predicting market outcomes from neural data: the evidence"
+    },
+    {
+      "id": "mk-neuromarketing-evidence-6",
+      "name": "Eye tracking for packaging, shelf and digital"
+    },
+    {
+      "id": "mk-neuromarketing-evidence-7",
+      "name": "Implicit association and reaction-time methods"
+    },
+    {
+      "id": "mk-neuromarketing-evidence-8",
+      "name": "Commercial neuromarketing claims versus evidence"
+    },
+    {
+      "id": "mk-neuromarketing-evidence-9",
+      "name": "Reverse inference and other methodological pitfalls"
+    },
+    {
+      "id": "mk-neuromarketing-evidence-10",
+      "name": "Ethics of neuromarketing and neural privacy"
+    }
+  ]
+}

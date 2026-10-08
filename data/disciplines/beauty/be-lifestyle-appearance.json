@@ -1,0 +1,67 @@
+{
+  "id": "be-lifestyle-appearance",
+  "name": "Sleep, Stress, Exercise & the Exposome",
+  "category": "Lifestyle, Wellbeing & Appearance",
+  "level": 2,
+  "priority": "important",
+  "summary": "How sleep, stress, physical activity, smoking, pollution and other everyday exposures affect skin and hair, and what changes help.",
+  "prerequisites": [
+    "be-skin-biology"
+  ],
+  "related": [
+    "hf-sleep-science",
+    "py-stress-coping-resilience",
+    "hf-exercise-fundamentals",
+    "hf-lifestyle-medicine"
+  ],
+  "topics": [
+    {
+      "id": "be-lifestyle-appearance-1",
+      "name": "The exposome: the sum of external influences on skin"
+    },
+    {
+      "id": "be-lifestyle-appearance-2",
+      "name": "Sleep and skin: repair, dark circles and \"beauty sleep\" evidence"
+    },
+    {
+      "id": "be-lifestyle-appearance-3",
+      "name": "Stress and skin: cortisol, flares and psychodermatology"
+    },
+    {
+      "id": "be-lifestyle-appearance-4",
+      "name": "Stress and hair loss"
+    },
+    {
+      "id": "be-lifestyle-appearance-5",
+      "name": "Exercise and skin: circulation, sweating and acne mechanica"
+    },
+    {
+      "id": "be-lifestyle-appearance-6",
+      "name": "Exercise, ageing and appearance"
+    },
+    {
+      "id": "be-lifestyle-appearance-7",
+      "name": "Smoking and skin ageing"
+    },
+    {
+      "id": "be-lifestyle-appearance-8",
+      "name": "Air pollution and skin"
+    },
+    {
+      "id": "be-lifestyle-appearance-9",
+      "name": "Blue light from screens: claims versus evidence"
+    },
+    {
+      "id": "be-lifestyle-appearance-10",
+      "name": "Climate, water hardness and skin"
+    },
+    {
+      "id": "be-lifestyle-appearance-11",
+      "name": "Mindfulness and relaxation in skin conditions"
+    },
+    {
+      "id": "be-lifestyle-appearance-12",
+      "name": "Building lasting self-care habits"
+    }
+  ]
+}

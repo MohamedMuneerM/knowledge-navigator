@@ -1,0 +1,65 @@
+{
+  "id": "bu-performance-management-control",
+  "name": "Performance Management & Management Control",
+  "category": "Accounting, Audit & Tax",
+  "level": 3,
+  "priority": "important",
+  "summary": "Designing measures, budgets and incentives so that managers' decisions line up with the organisation's goals.",
+  "prerequisites": [
+    "bu-managerial-cost-accounting"
+  ],
+  "related": [
+    "bu-business-strategy",
+    "bu-total-rewards"
+  ],
+  "topics": [
+    {
+      "id": "bu-performance-management-control-1",
+      "name": "Management control systems: purpose and design"
+    },
+    {
+      "id": "bu-performance-management-control-2",
+      "name": "Responsibility centres: cost, revenue, profit and investment centres"
+    },
+    {
+      "id": "bu-performance-management-control-3",
+      "name": "Divisional performance: ROI, residual income and EVA"
+    },
+    {
+      "id": "bu-performance-management-control-4",
+      "name": "Transfer pricing between divisions"
+    },
+    {
+      "id": "bu-performance-management-control-5",
+      "name": "Behavioural aspects of budgeting: participation, slack and gaming"
+    },
+    {
+      "id": "bu-performance-management-control-6",
+      "name": "Beyond budgeting and rolling forecasts"
+    },
+    {
+      "id": "bu-performance-management-control-7",
+      "name": "The balanced scorecard and strategy maps"
+    },
+    {
+      "id": "bu-performance-management-control-8",
+      "name": "KPIs and dashboards: choosing and avoiding perverse incentives"
+    },
+    {
+      "id": "bu-performance-management-control-9",
+      "name": "Incentive compensation linked to performance"
+    },
+    {
+      "id": "bu-performance-management-control-10",
+      "name": "Performance measurement in service and nonprofit organisations"
+    },
+    {
+      "id": "bu-performance-management-control-11",
+      "name": "Benchmarking and continuous improvement"
+    },
+    {
+      "id": "bu-performance-management-control-12",
+      "name": "Controls in decentralised and digital organisations"
+    }
+  ]
+}

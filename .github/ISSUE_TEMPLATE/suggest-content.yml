@@ -19,6 +19,11 @@ body:
         - "Mechanical Engineering"
         - "Materials Science & Engineering"
         - "Aerospace Engineering"
+        - "Psychology"
+        - "Health, Fitness & Nutrition"
+        - "Beauty & Personal Care"
+        - "Business & Management"
+        - "Marketing & Sales"
         - "A new discipline"
     validations:
       required: true

@@ -1,0 +1,69 @@
+{
+  "id": "bu-contract-commercial-law",
+  "name": "Contract & Commercial Law",
+  "category": "Law, Governance, Ethics & Sustainability",
+  "level": 3,
+  "priority": "important",
+  "summary": "How commercial contracts are formed, interpreted and enforced, including sales of goods, agency and secured transactions.",
+  "prerequisites": [
+    "bu-business-law"
+  ],
+  "related": [
+    "bu-procurement-sourcing",
+    "bu-negotiation"
+  ],
+  "topics": [
+    {
+      "id": "bu-contract-commercial-law-1",
+      "name": "Offer, acceptance, consideration and intention to create legal relations"
+    },
+    {
+      "id": "bu-contract-commercial-law-2",
+      "name": "Capacity, legality and formalities"
+    },
+    {
+      "id": "bu-contract-commercial-law-3",
+      "name": "Contract terms: express, implied, conditions and warranties"
+    },
+    {
+      "id": "bu-contract-commercial-law-4",
+      "name": "Exclusion and limitation clauses"
+    },
+    {
+      "id": "bu-contract-commercial-law-5",
+      "name": "Misrepresentation, mistake, duress and undue influence"
+    },
+    {
+      "id": "bu-contract-commercial-law-6",
+      "name": "Performance, frustration and force majeure"
+    },
+    {
+      "id": "bu-contract-commercial-law-7",
+      "name": "Breach and remedies: damages, specific performance and injunctions"
+    },
+    {
+      "id": "bu-contract-commercial-law-8",
+      "name": "Sale of goods (UCC Article 2, UK Sale of Goods Act, CISG)"
+    },
+    {
+      "id": "bu-contract-commercial-law-9",
+      "name": "Commercial agency and distribution agreements"
+    },
+    {
+      "id": "bu-contract-commercial-law-10",
+      "name": "Secured transactions and retention of title"
+    },
+    {
+      "id": "bu-contract-commercial-law-11",
+      "name": "Negotiable instruments and payment law: an overview"
+    },
+    {
+      "id": "bu-contract-commercial-law-12",
+      "name": "Drafting and reviewing commercial contracts"
+    },
+    {
+      "id": "bu-contract-commercial-law-13",
+      "name": "E-contracts and electronic signatures"
+    }
+  ]
+}

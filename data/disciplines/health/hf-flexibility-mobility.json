@@ -1,0 +1,68 @@
+{
+  "id": "hf-flexibility-mobility",
+  "name": "Flexibility, Mobility & Stretching",
+  "category": "Fitness Training & Programme Design",
+  "level": 2,
+  "priority": "important",
+  "summary": "What flexibility and mobility are, what stretching does and does not do, and how to build a routine.",
+  "prerequisites": [
+    "hf-exercise-fundamentals"
+  ],
+  "related": [
+    "hf-functional-anatomy-kinesiology"
+  ],
+  "topics": [
+    {
+      "id": "hf-flexibility-mobility-1",
+      "name": "Flexibility, mobility and stability: definitions"
+    },
+    {
+      "id": "hf-flexibility-mobility-2",
+      "name": "What limits range of motion"
+    },
+    {
+      "id": "hf-flexibility-mobility-3",
+      "name": "Types of stretching: static, dynamic, PNF and ballistic"
+    },
+    {
+      "id": "hf-flexibility-mobility-4",
+      "name": "Acute effects of static stretching on strength and power"
+    },
+    {
+      "id": "hf-flexibility-mobility-5",
+      "name": "Long-term adaptations: stretch tolerance versus tissue change"
+    },
+    {
+      "id": "hf-flexibility-mobility-6",
+      "name": "Stretching and injury prevention: the evidence"
+    },
+    {
+      "id": "hf-flexibility-mobility-7",
+      "name": "Foam rolling and self-myofascial release"
+    },
+    {
+      "id": "hf-flexibility-mobility-8",
+      "name": "Joint mobility routines"
+    },
+    {
+      "id": "hf-flexibility-mobility-9",
+      "name": "Hypermobility"
+    },
+    {
+      "id": "hf-flexibility-mobility-10",
+      "name": "Assessing flexibility"
+    },
+    {
+      "id": "hf-flexibility-mobility-11",
+      "name": "Mobility for desk workers"
+    },
+    {
+      "id": "hf-flexibility-mobility-12",
+      "name": "Flexibility in older adults"
+    },
+    {
+      "id": "hf-flexibility-mobility-13",
+      "name": "Designing a flexibility routine"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "marketing",
+  "name": "Marketing & Sales",
+  "icon": "📣",
+  "color": "#f43f5e",
+  "prefix": "mk",
+  "description": "How customers are found, persuaded and kept: consumer behaviour and research, brand and marketing strategy, product, price and channels, communications and creative, digital marketing, growth and analytics, and professional selling, to degree and MBA depth.",
+  "categories": [
+    "Marketing Foundations",
+    "Customers & Insight",
+    "Brand & Strategy",
+    "Product, Price & Place",
+    "Communications & Creative",
+    "Digital Marketing",
+    "Growth & Analytics",
+    "Sales & Customer Relationships",
+    "Specialised Marketing"
+  ]
+}

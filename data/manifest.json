@@ -1,5 +1,5 @@
 {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "disciplines": [
     "math",
     "physics",
@@ -11,7 +11,12 @@
     "ai",
     "mechanical",
     "materials",
-    "aerospace"
+    "aerospace",
+    "psychology",
+    "health",
+    "beauty",
+    "business",
+    "marketing"
   ],
   "roadmaps": [
     "cosmos",
@@ -26,6 +31,15 @@
     "ai-engineer",
     "data-scientist",
     "quantum",
-    "theoretical-physicist"
+    "theoretical-physicist",
+    "mental-wellness",
+    "fitness-physical-wellness",
+    "beauty-self-care",
+    "whole-person-wellbeing",
+    "psychologist",
+    "understanding-people",
+    "startup-founder",
+    "business-fundamentals",
+    "digital-marketer"
   ]
 }

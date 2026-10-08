@@ -1,0 +1,65 @@
+{
+  "id": "mk-revenue-operations",
+  "name": "Sales & Revenue Operations",
+  "category": "Sales & Customer Relationships",
+  "level": 3,
+  "priority": "advanced",
+  "summary": "The operations function that aligns marketing, sales and customer success around shared processes, data, tools and planning.",
+  "prerequisites": [
+    "mk-sales-management",
+    "mk-crm-marketing-automation"
+  ],
+  "related": [
+    "mk-martech-data-stack"
+  ],
+  "topics": [
+    {
+      "id": "mk-revenue-operations-1",
+      "name": "What revenue operations (RevOps) is and why it emerged"
+    },
+    {
+      "id": "mk-revenue-operations-2",
+      "name": "The revenue engine: lifecycle stages and handovers"
+    },
+    {
+      "id": "mk-revenue-operations-3",
+      "name": "Funnel definitions and shared metrics"
+    },
+    {
+      "id": "mk-revenue-operations-4",
+      "name": "CRM administration and data governance"
+    },
+    {
+      "id": "mk-revenue-operations-5",
+      "name": "Lead and account routing"
+    },
+    {
+      "id": "mk-revenue-operations-6",
+      "name": "Territory and capacity planning"
+    },
+    {
+      "id": "mk-revenue-operations-7",
+      "name": "Forecasting methods and forecast accuracy"
+    },
+    {
+      "id": "mk-revenue-operations-8",
+      "name": "Deal desk and quote-to-cash"
+    },
+    {
+      "id": "mk-revenue-operations-9",
+      "name": "Sales enablement operations and tooling"
+    },
+    {
+      "id": "mk-revenue-operations-10",
+      "name": "Revenue analytics and reporting"
+    },
+    {
+      "id": "mk-revenue-operations-11",
+      "name": "Commission operations"
+    },
+    {
+      "id": "mk-revenue-operations-12",
+      "name": "Annual planning and go-to-market modelling"
+    }
+  ]
+}

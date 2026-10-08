@@ -108,8 +108,9 @@ To add a topic, append `{ "name": "…" }` to the chapter's `topics`. The build 
 
 To add a chapter, create `data/disciplines/<discipline>/<prefix>-<kebab-name>.json`. The id must
 match the file name and start with the discipline's prefix (`ma`, `ph`, `ch`, `bi`, `ea`, `cs`,
-`el`, `ai`, `me`, `mt`, `ae`). Use a category that already exists in that discipline's
-`discipline.json`, or add a new one there. Then run the build and fix whatever it reports.
+`el`, `ai`, `me`, `mt`, `ae`, `py`, `hf`, `be`, `bu`, `mk`). Use a category that already exists in
+that discipline's `discipline.json`, or add a new one there. Then run the build and fix whatever it
+reports.
 
 To add a roadmap, copy an existing file in `data/roadmaps/`, give it a new id and add that id to
 `data/manifest.json`. `python scripts/path.py <chapter-id>` prints the full prerequisite path to any

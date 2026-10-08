@@ -1,0 +1,66 @@
+{
+  "id": "mk-martech-data-stack",
+  "name": "Marketing Technology & Data Stack",
+  "category": "Growth & Analytics",
+  "level": 3,
+  "priority": "advanced",
+  "summary": "The software and data infrastructure behind modern marketing, and how to choose, integrate and govern it.",
+  "prerequisites": [
+    "mk-crm-marketing-automation",
+    "mk-web-product-analytics"
+  ],
+  "related": [
+    "ai-data-engineering",
+    "cs-databases"
+  ],
+  "topics": [
+    {
+      "id": "mk-martech-data-stack-1",
+      "name": "The martech landscape and stack categories"
+    },
+    {
+      "id": "mk-martech-data-stack-2",
+      "name": "Marketing data sources and identity"
+    },
+    {
+      "id": "mk-martech-data-stack-3",
+      "name": "Customer data platforms versus data warehouses"
+    },
+    {
+      "id": "mk-martech-data-stack-4",
+      "name": "Warehouse-native marketing and reverse ETL"
+    },
+    {
+      "id": "mk-martech-data-stack-5",
+      "name": "Identity resolution"
+    },
+    {
+      "id": "mk-martech-data-stack-6",
+      "name": "Data clean rooms"
+    },
+    {
+      "id": "mk-martech-data-stack-7",
+      "name": "SQL basics for marketers"
+    },
+    {
+      "id": "mk-martech-data-stack-8",
+      "name": "Integration patterns and APIs"
+    },
+    {
+      "id": "mk-martech-data-stack-9",
+      "name": "Selecting and buying martech"
+    },
+    {
+      "id": "mk-martech-data-stack-10",
+      "name": "Martech governance, ownership and adoption"
+    },
+    {
+      "id": "mk-martech-data-stack-11",
+      "name": "Marketing operations roles"
+    },
+    {
+      "id": "mk-martech-data-stack-12",
+      "name": "Total cost and stack consolidation"
+    }
+  ]
+}

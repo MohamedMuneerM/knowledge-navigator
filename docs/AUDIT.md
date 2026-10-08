@@ -1,4 +1,4 @@
-# Knowledge base audit, September 2026
+# Knowledge base audit, September–October 2026
 
 This audit asks two questions. If someone works through a discipline chapter by chapter, will they
 have covered the whole field? And is everything grouped and ordered correctly?
@@ -41,7 +41,12 @@ in a browser still matches.
 | Mechanical Engineering | ABET, NCEES FE and three PE exams, ASME, MIT 2 | Didn't exist | 75 chapters, 928 topics |
 | Materials Science & Eng. | ABET, MIT 3, Callister, Ashby, TMS/MRS | Didn't exist | 83 chapters, 1,011 topics |
 | Aerospace Engineering | ABET, MIT 16, NASA Technology Taxonomy, Sutton, Curtis, SMAD | Didn't exist | 111 chapters, 1,289 topics |
-| Total | | 4 disciplines, 632 chapters, about 3,575 topics | 11 disciplines, 1,432 chapters, 14,439 topics |
+| Psychology | APA Guidelines 3.0 and Introductory Psychology Initiative, BPS standards, OpenStax, DSM-5-TR / ICD-11, APA and NICE treatment guidelines | Didn't exist | 108 chapters, 1,524 topics |
+| Health, Fitness & Nutrition | ACSM and NSCA certification outlines, WHO and US activity guidelines, ACEND dietetics competencies, ACLM, CEPH, NCCIH, kinesiology degrees | Didn't exist | 89 chapters, 1,257 topics |
+| Beauty & Personal Care | Cosmetic-science degrees (Cincinnati, FDU, LCF), SCC, NIC and CIDESCO esthetics outlines, Milady, Draelos, EU 1223/2009, FDA MoCRA | Didn't exist | 62 chapters, 1,054 topics |
+| Business & Management | AACSB, MBA cores (HBS, Wharton, Stanford, MIT Sloan, INSEAD, LBS), ACCA/CPA, CFA Level I, PMBOK, SHRM BASK, YC Startup School | Didn't exist | 100 chapters, 1,350 topics |
+| Marketing & Sales | CIM and AMA PCM syllabi, Kotler & Keller, Ehrenberg-Bass and IPA research, DMI, UK B2B sales standard | Didn't exist | 75 chapters, 1,010 topics |
+| Total | | 4 disciplines, 632 chapters, about 3,575 topics | 16 disciplines, 1,866 chapters, 20,634 topics |
 
 ## How the learning order works
 
@@ -53,7 +58,7 @@ Rocket Engines* needs *Heat Transfer* from mechanical engineering, which needs *
 Thermodynamics*, which needs *Calculus* from maths.
 
 The build rejects cycles and flags redundant prerequisites, and no chapter depends on a chapter of a
-higher level. Only 24 chapters have no prerequisites, and each is a genuine starting point: an
+higher level. Only 30 chapters have no prerequisites, and each is a genuine starting point: an
 introductory course, lab safety or history.
 
 A discipline's stages follow the full graph, so a chapter always comes after everything it depends
@@ -61,7 +66,7 @@ on, including chapters in other disciplines.
 
 ## Roadmaps
 
-There are 13 goal roadmaps. Each is complete: read from top to bottom, it never reaches a chapter
+There are 22 goal roadmaps. Each is complete: read from top to bottom, it never reaches a chapter
 whose prerequisites haven't already appeared. The build checks this, and currently finds no gaps.
 
 | Roadmap | Stages | Chapters | Disciplines used |
@@ -79,6 +84,15 @@ whose prerequisites haven't already appeared. The build checks this, and current
 | Data Scientist | 10 | 76 | 3 |
 | Quantum Computing & Quantum Technology | 10 | 78 | 7 |
 | Theoretical Physicist | 10 | 72 | 3 |
+| Mental Wellness | 9 | 46 | 3 |
+| Physical Fitness & Wellness | 11 | 56 | 5 |
+| Beauty & Self-Care | 9 | 52 | 6 |
+| Whole-Person Wellbeing: Body, Mind & Soul | 10 | 51 | 4 |
+| Psychologist | 10 | 81 | 3 |
+| Understanding People: Behaviour, Mind & Influence | 9 | 43 | 4 |
+| Startup Founder | 10 | 64 | 3 |
+| Business Fundamentals: The MBA Core | 10 | 67 | 3 |
+| Digital Marketer & Growth | 9 | 53 | 3 |
 
 The large roadmaps are large because their goals are broad. Iron Man draws on mechanics, materials,
 biology, power electronics, AI and flight. When only part of a chapter is needed, the roadmap marks
@@ -101,6 +115,15 @@ chapters on software practice (Git, CI/CD, testing) now have fuller Computer Sci
 
 Chemistry covers propellants and energetic materials at a conceptual level only, with no synthesis
 routes.
+
+The five disciplines added in October 2026 (psychology, health, beauty, business and marketing) feed
+roadmaps for everyday learners as well as degree-level study. Their level 1 and 2 chapters therefore
+have short prerequisite chains that never go beyond school maths, introductory chemistry and
+introductory biology. The university-level biology, maths and physics come in only at level 3 and
+above. The health, psychology and beauty chapters teach the science and say when to see a
+professional. They are not medical advice, and procedures such as injectables are covered at overview
+level only. Economics lives inside Business & Management, and philosophy appears only as a
+psychology chapter on Stoicism and other philosophies of the good life.
 
 Civil, chemical and biomedical engineering aren't covered yet, and statistics lives inside
 mathematics rather than being a discipline of its own. Any of these could be added the same way.

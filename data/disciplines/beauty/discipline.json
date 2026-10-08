@@ -1,0 +1,25 @@
+{
+  "id": "beauty",
+  "name": "Beauty & Personal Care",
+  "icon": "✨",
+  "color": "#fda4af",
+  "prefix": "be",
+  "description": "Evidence-based beauty and self-care: skin, hair and nail science, skincare, cosmetic chemistry and formulation, makeup, fragrance, grooming and personal style, professional aesthetic treatments, and the safety and regulation of cosmetics.",
+  "categories": [
+    "Foundations of Beauty Science",
+    "Skin Science",
+    "Skin Conditions & Concerns",
+    "Skincare Practice & Active Ingredients",
+    "Sun Protection",
+    "Cosmetic Chemistry & Formulation",
+    "Hair & Scalp",
+    "Nails, Hands & Feet",
+    "Makeup & Colour",
+    "Fragrance & Perfumery",
+    "Body Care & Grooming",
+    "Personal Style & Image",
+    "Aesthetic Procedures & Cosmetic Dermatology",
+    "Lifestyle, Wellbeing & Appearance",
+    "Safety, Regulation & Industry"
+  ]
+}
