@@ -115,6 +115,8 @@ button.card:hover, a.card:hover { border-color: var(--line2); transform: transla
 .chip.p-core { color: var(--core); } .chip.p-important { color: var(--important); }
 .chip.p-advanced { color: var(--advanced); } .chip.p-optional { color: var(--optional); }
 .chip .d { width: 7px; height: 7px; border-radius: 50%; }
+.chip.region { color: var(--text); background: var(--accent-bg); }
+.region-note { margin-top: 10px; padding: 8px 10px; border-radius: 8px; background: var(--accent-bg); font-size: 12.5px; }
 .toggle { display: inline-flex; padding: 3px; border-radius: 9px; background: var(--panel2); gap: 2px; }
 .toggle button { height: 28px; padding: 0 11px; border-radius: 7px; color: var(--muted); font-size: 13px; }
 .toggle button.on { background: var(--panel); color: var(--text); box-shadow: 0 1px 3px rgba(0,0,0,.2); }
@@ -367,6 +369,9 @@ const sd = s => `<span class="sd ${s}" title="${s.replace('-', ' ')}"></span>`;
 const prioChip = p => `<span class="chip p-${p}">${p}</span>`;
 const levelChip = l => `<span class="chip" title="${LEVELS[l]}"><span class="d" style="background:${LEVEL_COLORS[l]}"></span>L${l} · ${LEVELS[l]}</span>`;
 const discChip = s => `<span class="chip"><span class="d" style="background:${s.color}"></span>${esc(s.name)}</span>`;
+const regionName = code => KB.regions?.[code]?.name || code;
+// Region-specific chapters (laws, institutions, markets of one country or state) carry a visible marker everywhere.
+const regionChip = code => code ? `<span class="chip region" title="Specific to ${esc(regionName(code))}: laws, institutions and figures here may not apply elsewhere">📍 ${esc(regionName(code))}</span>` : '';
 
 function chapterCard(c, opts = {}) {
   const s = st(c.id), sj = subj(c), pct = topicPct(c);
@@ -380,6 +385,7 @@ function chapterCard(c, opts = {}) {
       ${opts.disc ? discChip(sj) : ''}
       <span class="chip" title="${LEVELS[c.level]}"><span class="d" style="background:${LEVEL_COLORS[c.level]}"></span>L${c.level}</span>
       ${prioChip(c.priority)}
+      ${regionChip(c.region)}
       <span class="faint small">${c.topics.length} topics${pct ? ` · <span style="color:var(--done)">${pct}%</span>` : ''}</span>
       ${needs}
     </div>
@@ -460,14 +466,15 @@ function disciplineCard(s) {
   </a>`;
 }
 
-const dState = { mode: 'order', prio: new Set(PRIO), status: 'all' };
+const dState = { mode: 'order', prio: new Set(PRIO), status: 'all', regional: true };
 try { Object.assign(dState, { mode: localStorage.getItem('kn_dmode') || 'order' }); } catch (e) { /* ignore */ }
 
 function viewDiscipline(id) {
   const s = SUBJ.get(id);
   if (!s) return notFound();
   const p = progressOf(s.chapters.map(c => c.id));
-  const visible = c => dState.prio.has(c.priority) && (dState.status === 'all' || (dState.status === 'ready' ? st(c.id) === 'not-started' && isReady(c) : st(c.id) === dState.status));
+  const hasRegional = s.chapters.some(c => c.region);
+  const visible = c => dState.prio.has(c.priority) && (dState.regional || !c.region) && (dState.status === 'all' || (dState.status === 'ready' ? st(c.id) === 'not-started' && isReady(c) : st(c.id) === dState.status));
   const chs = s.chapters.filter(visible);
   let body = '';
   if (dState.mode === 'order') {
@@ -504,6 +511,7 @@ function viewDiscipline(id) {
       </div>
       <span class="spacer"></span>
       ${PRIO.map(pr => `<button class="fchip ${dState.prio.has(pr) ? 'on' : ''}" data-prio="${pr}">${pr}</button>`).join('')}
+      ${hasRegional ? `<button class="fchip ${dState.regional ? 'on' : ''}" data-regional title="Show or hide chapters specific to one country or state">📍 region-specific</button>` : ''}
       <select class="btn" id="statusFilter" aria-label="Status filter">
         ${[['all', 'All statuses'], ['ready', 'Ready to start'], ['not-started', 'Not started'], ['in-progress', 'In progress'], ['done', 'Done']].map(([v, n]) => `<option value="${v}" ${dState.status === v ? 'selected' : ''}>${n}</option>`).join('')}
       </select>
@@ -535,7 +543,7 @@ function viewRoadmap(id) {
           ${focus.length ? `<div class="i-focus">Focus: ${focus.map(esc).join(' · ')}</div>` : ''}</div>
         <div class="i-side">${next ? '<span class="next-tag">NEXT UP →</span>' : ''}
           <span class="chip"><span class="d" style="background:${sj.color}"></span>${sj.icon} ${esc(sj.name)}</span>
-          <span class="chip">${it.depth === 'selected' ? 'Selected topics' : 'Full chapter'} · L${c.level}</span></div>
+          <span class="chip">${it.depth === 'selected' ? 'Selected topics' : 'Full chapter'} · L${c.level}</span>${regionChip(c.region)}</div>
       </button>`;
     }).join('');
     return `<div class="tl-stage ${complete ? 'complete' : ''} ${current ? 'current' : ''}">
@@ -548,7 +556,7 @@ function viewRoadmap(id) {
     <div class="hero"><div class="h-icon">${r.icon}</div><div style="flex:1;min-width:0">
       <h1>${esc(r.name)}</h1>
       <p class="lede">${esc(r.description || r.tagline || '')}</p>
-      <div class="row" style="margin-top:12px">${discs.map(d => discChip(SUBJ.get(d))).join('')}</div>
+      <div class="row" style="margin-top:12px">${regionChip(r.region)}${discs.map(d => discChip(SUBJ.get(d))).join('')}</div>
       <div class="row faint small" style="margin-top:12px">${r.stages.length} stages · ${ids.length} chapters · ${p.done} done · ${p.prog} in progress</div>
       <div class="bar" style="margin-top:8px;max-width:420px"><i style="width:${p.pct}%"></i></div>
     </div></div>
@@ -615,7 +623,8 @@ function renderDrawer(cid, focus = []) {
       <div class="dr-crumbs"><a href="#/d/${sj.id}">${sj.icon} ${esc(sj.name)}</a><span>›</span><span>${esc(c.category)}</span></div>
       <div class="dr-title">${esc(c.name)}</div>
       ${c.summary ? `<p class="muted" style="margin-top:6px">${esc(c.summary)}</p>` : ''}
-      <div class="row" style="margin-top:10px">${levelChip(c.level)}${prioChip(c.priority)}<span class="chip">Stage ${c.stage} in ${esc(sj.name)}</span></div>
+      <div class="row" style="margin-top:10px">${levelChip(c.level)}${prioChip(c.priority)}${regionChip(c.region)}<span class="chip">Stage ${c.stage} in ${esc(sj.name)}</span></div>
+      ${c.region ? `<div class="region-note">📍 This chapter is specific to <b>${esc(regionName(c.region))}</b>. Laws, thresholds and institutions change, so check the official sources before you rely on a figure.</div>` : ''}
       <div class="status-seg" role="group" aria-label="Status">
         ${[['not-started', 'Not started'], ['in-progress', 'Learning'], ['done', 'Done']].map(([v, n]) => `<button data-s="${v}" class="${s === v ? 'on' : ''}">${sd(v)} ${n}</button>`).join('')}
       </div>
@@ -748,6 +757,7 @@ document.addEventListener('click', ev => {
   if (tog) { dState.mode = tog.dataset.v; try { localStorage.setItem('kn_dmode', dState.mode); } catch (e) { /* ignore */ } refresh(); return; }
   const pr = t.closest('[data-prio]');
   if (pr) { const v = pr.dataset.prio; dState.prio.has(v) ? dState.prio.delete(v) : dState.prio.add(v); refresh(); return; }
+  if (t.closest('[data-regional]')) { dState.regional = !dState.regional; refresh(); return; }
   const md = t.closest('[data-markdone]');
   if (md) { md.dataset.markdone.split(',').forEach(id => setStatus(id, 'done')); toast('Marked as known'); refresh(); return; }
   const dl = t.closest('[data-dellink]');

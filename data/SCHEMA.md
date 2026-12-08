@@ -78,6 +78,31 @@ prerequisite graph. There's no manual ordering to maintain.
 - Cycles aren't allowed, and the build rejects them.
 - `related` means "the same subject seen from another angle". It doesn't imply order.
 
+### Region-specific chapters
+
+Most chapters are true everywhere. A chapter about one country's or state's laws, taxes,
+institutions or markets (for example India's GST, or Tamil Nadu's business environment) must say so:
+
+```jsonc
+"region": "IN"          // an ISO 3166 code listed under "regions" in data/manifest.json
+```
+
+```jsonc
+// data/manifest.json
+"regions": {
+  "IN":    { "name": "India" },
+  "IN-TN": { "name": "Tamil Nadu, India", "parent": "IN" }   // ISO 3166-2 subdivision
+}
+```
+
+- Leave `region` out for anything that holds everywhere. Put general ideas (what a sales tax is,
+  how employment law works) in a general chapter, and only the local rules in the regional one.
+- A regional chapter can depend on general chapters. A general chapter can never depend on a
+  regional one, so nobody elsewhere is routed through another country's rules. A chapter for
+  `IN-TN` may depend on an `IN` chapter, but not the other way round. The build enforces this.
+- Only a roadmap with a matching `"region"` may include regional chapters.
+- The app marks regional chapters with a 📍 badge and a note, and lets readers hide them.
+
 ### Ids
 
 - Chapter ids look like `<prefix>-<kebab-case-name>` and use only lowercase letters, digits and
@@ -109,7 +134,8 @@ prerequisite graph. There's no manual ordering to maintain.
       ]
     }
   ],
-  "related": ["cosmos"]
+  "related": ["cosmos"],
+  "region": "IN"                        // optional; only for a roadmap about one region
 }
 ```
 

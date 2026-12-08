@@ -20,7 +20,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / 'data'
 LEVELS = {1, 2, 3, 4, 5}
 PRIORITIES = ['core', 'important', 'advanced', 'optional']
-CHAPTER_KEYS = ['id', 'name', 'category', 'level', 'priority', 'summary', 'prerequisites', 'related', 'topics']
+CHAPTER_KEYS = ['id', 'name', 'category', 'level', 'priority', 'region', 'summary', 'prerequisites', 'related', 'topics']
 ID_RE = re.compile(r'[a-z0-9]+(?:-[a-z0-9]+)*')
 
 
@@ -154,6 +154,22 @@ def main():
     only = args[args.index('--only') + 1] if '--only' in args else None
     manifest = load(DATA / 'manifest.json')
     errors, warnings = [], []
+    regions = manifest.get('regions', {})
+    for code, reg in regions.items():
+        if not re.fullmatch(r'[A-Z]{2}(?:-[A-Z0-9]{1,3})?', code):
+            errors.append(f'manifest regions: "{code}" is not an ISO 3166 code such as "IN" or "IN-TN"')
+        if not reg.get('name'):
+            errors.append(f'manifest regions: {code} has no name')
+        if reg.get('parent') and reg['parent'] not in regions:
+            errors.append(f'manifest regions: {code}: unknown parent {reg["parent"]}')
+
+    def within(inner, outer):
+        """True when region `inner` is `outer` or lies inside it (None = everywhere)."""
+        while inner:
+            if inner == outer:
+                return True
+            inner = regions.get(inner, {}).get('parent')
+        return outer is None
 
     disciplines, unformatted = [], 0
     for did in manifest['disciplines']:
@@ -186,6 +202,8 @@ def main():
                 errors.append(f'{cid}: level must be 1-5 (got {ch.get("level")!r})')
             if ch.get('priority') not in PRIORITIES:
                 errors.append(f'{cid}: priority must be one of {PRIORITIES} (got {ch.get("priority")!r})')
+            if 'region' in ch and ch['region'] not in regions:
+                errors.append(f'{cid}: region "{ch["region"]}" is not listed under "regions" in data/manifest.json')
             if not ch.get('summary'):
                 warnings.append(f'{cid}: missing summary')
             if not ch.get('topics'):
@@ -212,6 +230,9 @@ def main():
                 errors.append(f'{cid}: lists itself as a prerequisite')
             elif chapters[p]['level'] > ch.get('level', 5):
                 warnings.append(f'{cid}: prerequisite {p} has a higher level ({chapters[p]["level"]} > {ch["level"]})')
+            if p in chapters and chapters[p].get('region') and not within(ch.get('region'), chapters[p]['region']):
+                errors.append(f'{cid}: prerequisite {p} is specific to {chapters[p]["region"]}, so it can only be a '
+                              f'prerequisite of chapters for that region')
         if len(set(prereqs)) != len(prereqs):
             warnings.append(f'{cid}: duplicate prerequisites')
         for r in ch.get('related', []):
@@ -292,6 +313,8 @@ def main():
         for field in ('name', 'icon', 'tagline', 'description', 'stages'):
             if not rm.get(field):
                 errors.append(f'roadmap {rid}: missing {field}')
+        if 'region' in rm and rm['region'] not in regions:
+            errors.append(f'roadmap {rid}: region "{rm["region"]}" is not listed under "regions" in data/manifest.json')
         for r in rm.get('related', []):
             if r not in manifest['roadmaps']:
                 errors.append(f'roadmap {rid}: unknown related roadmap {r}')
@@ -304,6 +327,9 @@ def main():
                     continue
                 if cid in position:
                     warnings.append(f'roadmap {rid}: {cid} listed twice')
+                if chapters[cid].get('region') and not within(rm.get('region'), chapters[cid]['region']):
+                    errors.append(f'roadmap {rid}: {cid} is specific to {chapters[cid]["region"]}; only a roadmap '
+                                  f'for that region can include it')
                 position.setdefault(cid, (si, ii))
                 if it.get('depth', 'full') not in ('full', 'selected'):
                     errors.append(f'roadmap {rid}: {cid}: depth must be "full" or "selected"')
@@ -346,7 +372,9 @@ def main():
         chs = sorted(d['chapters'], key=lambda c: (cats.index(c['category']), order[c['id']]))
         out_chs = [{
             'id': c['id'], 'name': c['name'], 'category': c['category'],
-            'level': c['level'], 'priority': c['priority'], 'summary': c.get('summary', ''),
+            'level': c['level'], 'priority': c['priority'],
+            **({'region': c['region']} if c.get('region') else {}),
+            'summary': c.get('summary', ''),
             'prerequisites': c['prerequisites'], 'related': c['related'],
             'unlocks': unlocks.get(c['id'], []),
             'order': order[c['id']], 'stage': stage[c['id']], 'depth': gdepth[c['id']],
@@ -363,6 +391,7 @@ def main():
         'generatedAt': datetime.date.today().isoformat(),
         'stats': {'disciplines': len(subjects), 'chapters': total_ch, 'topics': total_t,
                   'roadmaps': len(roadmaps), 'prerequisiteLinks': sum(len(v) for v in edges.values())},
+        'regions': regions,
         'subjects': subjects,
         'roadmaps': roadmaps,
         'redirects': {k: v for k, v in redirects.items() if not k.startswith('_')},
