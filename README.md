@@ -14,7 +14,7 @@ sign-up, and your progress stays in your browser.
 
 ## What's inside
 
-16 disciplines, 1,866 chapters, 20,634 topics, 3,049 prerequisite links and 22 roadmaps.
+16 disciplines, 1,877 chapters, 20,758 topics, 3,068 prerequisite links and 23 roadmaps.
 
 The disciplines are Mathematics, Physics, Chemistry, Biology, Earth & Environmental Science,
 Computer Science, Electrical & Electronics Engineering, AI, Machine Learning & Robotics, Mechanical

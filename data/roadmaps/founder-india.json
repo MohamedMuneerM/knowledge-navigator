@@ -1,0 +1,188 @@
+{
+  "id": "founder-india",
+  "name": "Founder in India",
+  "icon": "🏢",
+  "region": "IN",
+  "tagline": "Run a small B2B software or services company in India: registration, tax, contracts, data, people and the local market.",
+  "description": "For founders and early team members of a small Indian B2B software, ERP or services company. Take it alongside or after the Startup Founder roadmap, which covers the general ideas; this one adds what is specific to India. It starts with the business basics it builds on, then the Indian business environment, setting up the company, income tax and GST, contracts, consumer and data law, delivering software for clients, and employing people. Laws and thresholds change, so each India chapter is a map of what to learn, to be checked against the official sources of the day.",
+  "outcomes": [
+    "Choose between proprietorship, LLP and private limited company for an Indian business and list the registrations and yearly filings that follow",
+    "Issue a correct GST invoice for a software service, track input tax credit and know when e-invoicing and export zero-rating apply",
+    "Work out which TDS a small company must deduct and deposit, and reconcile the TDS its customers deduct",
+    "Write a statement of work, get paid on time and know the remedies when a customer does not pay",
+    "Handle customers' personal data and commercial messages within the DPDP Act and TRAI's rules",
+    "Hire an employee, intern or freelancer correctly under the Labour Codes"
+  ],
+  "stages": [
+    {
+      "name": "The business basics this builds on",
+      "description": "The general chapters every Indian-specific chapter assumes. Skip any you already know.",
+      "items": [
+        {
+          "chapter": "bu-introduction-to-business",
+          "why": "How product, sales, money and people fit together in a business.",
+          "depth": "full"
+        },
+        {
+          "chapter": "ma-arithmetic-pre-algebra",
+          "why": "Percentages and ratios behind every tax rate, margin and threshold.",
+          "depth": "selected",
+          "focus": [
+            "ma-arithmetic-pre-algebra-4",
+            "ma-arithmetic-pre-algebra-5",
+            "ma-arithmetic-pre-algebra-6",
+            "ma-arithmetic-pre-algebra-7",
+            "ma-arithmetic-pre-algebra-9",
+            "ma-arithmetic-pre-algebra-11"
+          ]
+        },
+        {
+          "chapter": "ma-elementary-intermediate-algebra",
+          "why": "Enough algebra to write a cost formula and solve for break-even.",
+          "depth": "selected",
+          "focus": [
+            "ma-elementary-intermediate-algebra-5",
+            "ma-elementary-intermediate-algebra-6",
+            "ma-elementary-intermediate-algebra-7",
+            "ma-elementary-intermediate-algebra-11"
+          ]
+        },
+        {
+          "chapter": "bu-business-mathematics",
+          "why": "Margins, tax calculations, interest and break-even.",
+          "depth": "full"
+        },
+        {
+          "chapter": "bu-bookkeeping-basics",
+          "why": "GST and TDS are recorded in the books; you need to read them.",
+          "depth": "full"
+        },
+        {
+          "chapter": "bu-entrepreneurship-startups",
+          "why": "The general path from idea to first customers.",
+          "depth": "full"
+        },
+        {
+          "chapter": "bu-business-law",
+          "why": "How contracts, courts and liability work, before the Indian specifics.",
+          "depth": "full"
+        },
+        {
+          "chapter": "bu-legal-foundations-for-founders",
+          "why": "Entity choice, founder agreements and IP in general terms.",
+          "depth": "full"
+        },
+        {
+          "chapter": "bu-management-information-systems",
+          "why": "How businesses use systems such as ERP and CRM.",
+          "depth": "full"
+        },
+        {
+          "chapter": "bu-cybersecurity-privacy-for-managers",
+          "why": "Security and privacy basics that Indian data law builds on.",
+          "depth": "full"
+        },
+        {
+          "chapter": "bu-principles-of-management",
+          "why": "Planning, organising and control, which project management builds on.",
+          "depth": "full"
+        },
+        {
+          "chapter": "bu-project-management",
+          "why": "Scope, schedule and change control for client projects.",
+          "depth": "full"
+        }
+      ]
+    },
+    {
+      "name": "The Indian business environment",
+      "description": "How the economy, regulators, banks and payments work for a small company.",
+      "items": [
+        {
+          "chapter": "bu-india-business-environment",
+          "why": "Who regulates what, MSME and startup recognition, and how Indian SMEs buy and pay.",
+          "depth": "full"
+        },
+        {
+          "chapter": "bu-india-banking-payments-finance",
+          "why": "Current accounts, payment rails, recurring collections and government-backed credit.",
+          "depth": "full"
+        }
+      ]
+    },
+    {
+      "name": "Setting up the company",
+      "description": "Choosing a structure, registering it and keeping it compliant.",
+      "items": [
+        {
+          "chapter": "bu-india-company-registration-compliance",
+          "why": "Entity types under Indian law, incorporation, directors and annual filings.",
+          "depth": "full"
+        }
+      ]
+    },
+    {
+      "name": "Income tax and GST",
+      "description": "The two taxes a small software company deals with every month.",
+      "items": [
+        {
+          "chapter": "bu-india-income-tax-tds",
+          "why": "How the business and its founders are taxed, and the TDS it must deduct and track.",
+          "depth": "full"
+        },
+        {
+          "chapter": "bu-india-gst",
+          "why": "Registration, invoices, input tax credit, returns and exports for software and services.",
+          "depth": "full"
+        }
+      ]
+    },
+    {
+      "name": "Contracts, customers and data",
+      "description": "Signing customers safely, getting paid, and handling their data lawfully.",
+      "items": [
+        {
+          "chapter": "bu-india-commercial-consumer-law",
+          "why": "Enforceable agreements, stamping, payment remedies and advertising rules.",
+          "depth": "full"
+        },
+        {
+          "chapter": "bu-india-data-protection-cyber-law",
+          "why": "The DPDP Act, CERT-In reporting and TRAI's rules for calls and messages.",
+          "depth": "full"
+        }
+      ]
+    },
+    {
+      "name": "Delivering software for clients",
+      "description": "The services business itself, and the ERP systems many SME customers need.",
+      "items": [
+        {
+          "chapter": "bu-software-services-business",
+          "why": "Contracts, estimates, delivery, handover and support for client work.",
+          "depth": "full"
+        },
+        {
+          "chapter": "bu-erp-systems-implementation",
+          "why": "ERP modules and implementation, the core of many SME software projects.",
+          "depth": "full"
+        }
+      ]
+    },
+    {
+      "name": "Employing people",
+      "description": "Hiring employees, interns and freelancers correctly.",
+      "items": [
+        {
+          "chapter": "bu-india-employment-labour-law",
+          "why": "Contracts, wages, social security, POSH and exits under the Labour Codes.",
+          "depth": "full"
+        }
+      ]
+    }
+  ],
+  "related": [
+    "startup-founder",
+    "business-fundamentals"
+  ]
+}

@@ -43,7 +43,7 @@ with sync_playwright() as p:
         page.on('console', lambda m: m.type == 'error' and errors.append(m.text))
 
         for route in ['#/', '#/d/electronics', '#/r/rocket-science', '#/path/ph-general-relativity', '#/d/math',
-                      '#/d/psychology', '#/r/startup-founder']:
+                      '#/d/psychology', '#/r/startup-founder', '#/r/founder-india']:
             page.goto(BASE + route)
             page.wait_for_selector('#view .card, #view .item, #view h1')
             height = page.evaluate('document.documentElement.scrollHeight')
@@ -94,6 +94,21 @@ with sync_playwright() as p:
         page.click('#themeBtn')
         after = page.evaluate('document.documentElement.dataset.theme')
         check(before != after and after in ('light', 'dark'), f'{label}: theme toggles ({before} -> {after})')
+
+        # Region-specific chapters are marked and can be hidden
+        page.goto(BASE + '#/d/business')
+        page.wait_for_selector('.card.ch')
+        badges = page.locator('.card.ch .chip.region').count()
+        check(badges >= 9, f'{label}: regional chapters carry a region badge ({badges})')
+        page.click('[data-regional]')
+        page.wait_for_timeout(150)
+        check(page.locator('.card.ch .chip.region').count() == 0, f'{label}: region filter hides regional chapters')
+        page.click('[data-regional]')
+        page.goto(BASE + '#/d/business?c=bu-india-gst')
+        page.wait_for_selector('#drawer.open')
+        check(page.is_visible('#drawer .region-note'), f'{label}: regional chapter panel shows the region note')
+        page.keyboard.press('Escape')
+        page.wait_for_timeout(250)
 
         page.goto(BASE + '#/path/ae-liquid-rocket-engines')
         page.wait_for_selector('.stage-num')

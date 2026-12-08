@@ -1,0 +1,51 @@
+{
+  "id": "bu-india-income-tax-tds",
+  "name": "Income Tax and TDS for Indian Businesses",
+  "category": "Accounting, Audit & Tax",
+  "level": 2,
+  "priority": "advanced",
+  "region": "IN",
+  "summary": "Income tax for Indian businesses and their founders under the Income-tax Act, 2025: how companies, LLPs and proprietors are taxed, advance tax and audits, and tax deducted at source on both sides of an invoice.",
+  "prerequisites": [
+    "bu-bookkeeping-basics",
+    "bu-india-business-environment"
+  ],
+  "related": [
+    "bu-business-taxation",
+    "bu-personal-finance"
+  ],
+  "topics": [
+    {
+      "id": "bu-india-income-tax-tds-1",
+      "name": "PAN and TAN for a business"
+    },
+    {
+      "id": "bu-india-income-tax-tds-2",
+      "name": "The Income-tax Act, 2025: what replaced the 1961 Act and how the tax year works"
+    },
+    {
+      "id": "bu-india-income-tax-tds-3",
+      "name": "Taxing business income: companies, LLPs, partnerships and proprietors compared"
+    },
+    {
+      "id": "bu-india-income-tax-tds-4",
+      "name": "Presumptive taxation for small businesses and professionals"
+    },
+    {
+      "id": "bu-india-income-tax-tds-5",
+      "name": "Advance tax, books of account, tax audit and statutory audit"
+    },
+    {
+      "id": "bu-india-income-tax-tds-6",
+      "name": "Tax deducted and collected at source (TDS and TCS): what a business must deduct on salaries, fees, contracts and rent, and how to deposit and report it"
+    },
+    {
+      "id": "bu-india-income-tax-tds-7",
+      "name": "TDS deducted by your customers: tracking it and matching it with the tax department's statements"
+    },
+    {
+      "id": "bu-india-income-tax-tds-8",
+      "name": "Founder personal tax: salary, dividends and partner remuneration compared"
+    }
+  ]
+}

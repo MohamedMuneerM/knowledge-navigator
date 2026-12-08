@@ -1,0 +1,59 @@
+{
+  "id": "bu-software-services-business",
+  "name": "Running a Software Services Business",
+  "category": "Technology & Digital Business",
+  "level": 2,
+  "priority": "important",
+  "summary": "How a small software services company works as a business: the kinds of firm, how contracts share risk, estimating and delivering client projects, handover and support, and turning repeated custom work into a product.",
+  "prerequisites": [
+    "bu-entrepreneurship-startups",
+    "bu-project-management"
+  ],
+  "related": [
+    "bu-management-consulting",
+    "bu-management-information-systems",
+    "cs-software-engineering-process"
+  ],
+  "topics": [
+    {
+      "id": "bu-software-services-business-1",
+      "name": "Kinds of software business: consulting, custom development, outsourcing and product companies"
+    },
+    {
+      "id": "bu-software-services-business-2",
+      "name": "Fixed-price vs time-and-materials contracts: who carries the risk"
+    },
+    {
+      "id": "bu-software-services-business-3",
+      "name": "Why software estimates fail, and how services firms protect themselves"
+    },
+    {
+      "id": "bu-software-services-business-4",
+      "name": "Running several client projects at once in a small team"
+    },
+    {
+      "id": "bu-software-services-business-5",
+      "name": "Handing over a delivered system: environments, credentials, documentation and training"
+    },
+    {
+      "id": "bu-software-services-business-6",
+      "name": "Maintenance and support for clients: tickets, service levels and maintenance-contract scope"
+    },
+    {
+      "id": "bu-software-services-business-7",
+      "name": "Ticketing and help-desk tools for delivery and support"
+    },
+    {
+      "id": "bu-software-services-business-8",
+      "name": "From services to product: spotting reusable functionality across custom projects"
+    },
+    {
+      "id": "bu-software-services-business-9",
+      "name": "Vertical vs horizontal SaaS"
+    },
+    {
+      "id": "bu-software-services-business-10",
+      "name": "Multi-tenant vs single-tenant SaaS: the business trade-offs"
+    }
+  ]
+}
