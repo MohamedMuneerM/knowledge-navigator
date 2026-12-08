@@ -1,0 +1,47 @@
+{
+  "id": "bu-tamil-nadu-business-environment",
+  "name": "Doing Business in Tamil Nadu",
+  "category": "Entrepreneurship & Startups",
+  "level": 2,
+  "priority": "advanced",
+  "region": "IN-TN",
+  "summary": "Doing business in Tamil Nadu: the state's economy and industrial clusters, how its key industries work, state institutions and support schemes, employer obligations, and selling to owner-managed businesses in Tamil and English.",
+  "prerequisites": [
+    "bu-india-business-environment"
+  ],
+  "related": [],
+  "topics": [
+    {
+      "id": "bu-tamil-nadu-business-environment-1",
+      "name": "Tamil Nadu's economy: major sectors and industrial clusters by region"
+    },
+    {
+      "id": "bu-tamil-nadu-business-environment-2",
+      "name": "How the state's key industries work: textiles and garments, auto components, engineering and food processing"
+    },
+    {
+      "id": "bu-tamil-nadu-business-environment-3",
+      "name": "Selling to owner-managed businesses in Tamil Nadu: language, relationships and trust signals"
+    },
+    {
+      "id": "bu-tamil-nadu-business-environment-4",
+      "name": "Business institutions: trade associations, chambers of commerce, SIDCO industrial estates and District Industries Centres"
+    },
+    {
+      "id": "bu-tamil-nadu-business-environment-5",
+      "name": "Startup support: StartupTN, TANSEED and the state startup policy"
+    },
+    {
+      "id": "bu-tamil-nadu-business-environment-6",
+      "name": "State industrial policy and MSME incentives"
+    },
+    {
+      "id": "bu-tamil-nadu-business-environment-7",
+      "name": "State employer obligations: Shops and Establishments registration, professional tax and the Labour Welfare Fund"
+    },
+    {
+      "id": "bu-tamil-nadu-business-environment-8",
+      "name": "Stamp duty and e-stamping in Tamil Nadu"
+    }
+  ]
+}

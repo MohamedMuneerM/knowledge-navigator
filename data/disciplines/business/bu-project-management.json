@@ -86,6 +86,14 @@
     {
       "id": "bu-project-management-15",
       "name": "Programme and portfolio management and the PMO"
+    },
+    {
+      "id": "bu-project-management-16",
+      "name": "Scope creep, change requests and change control"
+    },
+    {
+      "id": "bu-project-management-17",
+      "name": "Client acceptance and sign-off"
     }
   ]
 }

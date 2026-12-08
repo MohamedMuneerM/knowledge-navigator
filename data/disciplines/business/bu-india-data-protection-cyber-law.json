@@ -1,0 +1,38 @@
+{
+  "id": "bu-india-data-protection-cyber-law",
+  "name": "Data Protection, Cyber Law and Telemarketing Rules in India",
+  "category": "Law, Governance, Ethics & Sustainability",
+  "level": 2,
+  "priority": "advanced",
+  "region": "IN",
+  "summary": "India's rules for personal data, cybersecurity and commercial messages: the DPDP Act 2023 and DPDP Rules 2025, the IT Act and CERT-In reporting, TRAI's telemarketing rules, and what a software firm owes its customers' data.",
+  "prerequisites": [
+    "bu-india-business-environment",
+    "bu-cybersecurity-privacy-for-managers"
+  ],
+  "related": [
+    "mk-privacy-consent-data-protection"
+  ],
+  "topics": [
+    {
+      "id": "bu-india-data-protection-cyber-law-1",
+      "name": "The Digital Personal Data Protection Act 2023 and DPDP Rules 2025: duties, rights and the phased timeline"
+    },
+    {
+      "id": "bu-india-data-protection-cyber-law-2",
+      "name": "Handling customers' personal data as a service provider: processing on instructions, security safeguards and breaches"
+    },
+    {
+      "id": "bu-india-data-protection-cyber-law-3",
+      "name": "The IT Act 2000, cybercrime and CERT-In incident reporting"
+    },
+    {
+      "id": "bu-india-data-protection-cyber-law-4",
+      "name": "Commercial calls and messages: TRAI's rules on DND, DLT registration of headers and templates, and number series"
+    },
+    {
+      "id": "bu-india-data-protection-cyber-law-5",
+      "name": "Consent-based customer messaging: DPDP consent and WhatsApp Business policies"
+    }
+  ]
+}

@@ -65,6 +65,14 @@
     {
       "id": "bu-operations-management-13",
       "name": "Technology in operations: automation, robotics and digital twins"
+    },
+    {
+      "id": "bu-operations-management-14",
+      "name": "Standard operating procedures and process ownership"
+    },
+    {
+      "id": "bu-operations-management-15",
+      "name": "The Theory of Constraints: finding and exploiting the bottleneck"
     }
   ]
 }

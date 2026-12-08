@@ -1,0 +1,50 @@
+{
+  "id": "bu-india-employment-labour-law",
+  "name": "Employing People in India: the Labour Codes",
+  "category": "Law, Governance, Ethics & Sustainability",
+  "level": 2,
+  "priority": "advanced",
+  "region": "IN",
+  "summary": "Employing people in India under the four Labour Codes: contracts, wages and hours, social security, workplace safety and harassment prevention, interns and contractors, and ending employment properly.",
+  "prerequisites": [
+    "bu-india-business-environment"
+  ],
+  "related": [
+    "bu-employment-law",
+    "bu-human-resource-management"
+  ],
+  "topics": [
+    {
+      "id": "bu-india-employment-labour-law-1",
+      "name": "The four Labour Codes: Wages; Industrial Relations; Social Security; Occupational Safety, Health and Working Conditions"
+    },
+    {
+      "id": "bu-india-employment-labour-law-2",
+      "name": "Offer letters, appointment letters and employment agreements"
+    },
+    {
+      "id": "bu-india-employment-labour-law-3",
+      "name": "Minimum wages, the national floor wage, working hours, leave and holidays"
+    },
+    {
+      "id": "bu-india-employment-labour-law-4",
+      "name": "Paying wages: timing, permitted deductions and records"
+    },
+    {
+      "id": "bu-india-employment-labour-law-5",
+      "name": "Social security: EPF, ESI, gratuity, bonus and maternity benefit"
+    },
+    {
+      "id": "bu-india-employment-labour-law-6",
+      "name": "Preventing sexual harassment at work: the POSH Act, the internal committee and the complaint process"
+    },
+    {
+      "id": "bu-india-employment-labour-law-7",
+      "name": "Interns, apprentices, freelancers and contract labour"
+    },
+    {
+      "id": "bu-india-employment-labour-law-8",
+      "name": "Ending employment: notice, termination, full-and-final settlement and records"
+    }
+  ]
+}

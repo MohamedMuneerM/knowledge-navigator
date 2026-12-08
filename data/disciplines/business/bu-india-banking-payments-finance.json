@@ -1,0 +1,51 @@
+{
+  "id": "bu-india-banking-payments-finance",
+  "name": "Banking, Payments and Small-Business Finance in India",
+  "category": "Finance & Investment",
+  "level": 2,
+  "priority": "advanced",
+  "region": "IN",
+  "summary": "Banking, payments and finance for a small Indian business: current accounts and credit, payment rails, recurring collections, government-backed loans, startup funding schemes and receiving money from abroad.",
+  "prerequisites": [
+    "bu-india-business-environment",
+    "bu-bookkeeping-basics"
+  ],
+  "related": [
+    "bu-startup-finance-fundraising",
+    "bu-fintech"
+  ],
+  "topics": [
+    {
+      "id": "bu-india-banking-payments-finance-1",
+      "name": "India's banking system for businesses: bank types, current accounts, overdrafts and cash credit"
+    },
+    {
+      "id": "bu-india-banking-payments-finance-2",
+      "name": "Payment rails: UPI, NEFT, RTGS, IMPS, cheques and payment gateways"
+    },
+    {
+      "id": "bu-india-banking-payments-finance-3",
+      "name": "Collecting recurring payments: UPI Autopay, card e-mandates and RBI's pre-debit notification rules"
+    },
+    {
+      "id": "bu-india-banking-payments-finance-4",
+      "name": "Credit reports for businesses and founders: CIBIL scores and commercial credit reports"
+    },
+    {
+      "id": "bu-india-banking-payments-finance-5",
+      "name": "Working-capital finance for MSMEs: overdrafts, cash credit, invoice discounting and TReDS"
+    },
+    {
+      "id": "bu-india-banking-payments-finance-6",
+      "name": "Government-backed lending: CGTMSE guarantees, MUDRA and Stand-Up India"
+    },
+    {
+      "id": "bu-india-banking-payments-finance-7",
+      "name": "Startup India funding: the Seed Fund Scheme, the Fund of Funds and startup tax incentives"
+    },
+    {
+      "id": "bu-india-banking-payments-finance-8",
+      "name": "Receiving payments from abroad: FEMA basics, FIRC and e-BRC, and when an Import Export Code is needed"
+    }
+  ]
+}

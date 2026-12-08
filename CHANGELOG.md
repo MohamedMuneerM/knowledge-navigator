@@ -3,6 +3,25 @@
 Versions follow `data/manifest.json`. Content changes that add chapters or roadmaps bump the
 minor version; fixes bump the patch version.
 
+## 1.2.0: running a software business, and region-specific chapters
+
+- **Region-specific chapters.** A chapter about one country's or state's laws, taxes or institutions
+  now carries a `region` (an ISO 3166 code). The build keeps regional chapters out of general paths,
+  and the dashboard marks them with a 📍 badge and a note, and can hide them. See
+  [data/SCHEMA.md](data/SCHEMA.md).
+- **Two new general chapters:** Running a Software Services Business, and ERP Systems and
+  Implementation.
+- **Nine India chapters** (`IN`), plus one for Tamil Nadu (`IN-TN`): the Indian business
+  environment; banking, payments and finance; company registration and compliance; income tax and
+  TDS; GST; employment and the Labour Codes; contracts, consumers and getting paid; data protection,
+  cyber law and telemarketing rules; doing business in Tamil Nadu.
+- **New roadmap:** Founder in India (region `IN`).
+- 30 new topics in existing chapters, mostly for services businesses: statements of work and the
+  services contract stack, change control and client sign-off, retainers and maintenance contracts,
+  founder agreements, win/loss analysis, SOPs and the Theory of Constraints.
+- Now 16 disciplines, 1,877 chapters, 20,758 topics, 3,068 prerequisite links and 23 roadmaps.
+  No existing id changed.
+
 ## 1.1.0: mind, body and business
 
 - Five new disciplines, each audited against its professional standards and university curricula

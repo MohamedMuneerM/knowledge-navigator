@@ -1,0 +1,55 @@
+{
+  "id": "bu-india-gst",
+  "name": "GST for Small Businesses in India",
+  "category": "Accounting, Audit & Tax",
+  "level": 2,
+  "priority": "advanced",
+  "region": "IN",
+  "summary": "Goods and Services Tax for a small Indian business, with a focus on software and services: registration, invoices, input tax credit, returns, e-invoicing and exports.",
+  "prerequisites": [
+    "bu-bookkeeping-basics",
+    "bu-india-business-environment"
+  ],
+  "related": [
+    "bu-business-taxation",
+    "bu-bookkeeping-basics"
+  ],
+  "topics": [
+    {
+      "id": "bu-india-gst-1",
+      "name": "How GST works: CGST, SGST, IGST and the rate structure after the September 2025 reform"
+    },
+    {
+      "id": "bu-india-gst-2",
+      "name": "GST registration: turnover thresholds and when registration is compulsory regardless"
+    },
+    {
+      "id": "bu-india-gst-3",
+      "name": "Place of supply and time of supply"
+    },
+    {
+      "id": "bu-india-gst-4",
+      "name": "Tax invoices, credit notes and debit notes"
+    },
+    {
+      "id": "bu-india-gst-5",
+      "name": "Input tax credit, GST returns and reconciliation"
+    },
+    {
+      "id": "bu-india-gst-6",
+      "name": "E-invoicing (IRN) and e-way bills: who must use them"
+    },
+    {
+      "id": "bu-india-gst-7",
+      "name": "GST on software: development services, licences, SaaS subscriptions and maintenance contracts"
+    },
+    {
+      "id": "bu-india-gst-8",
+      "name": "Exporting software services: zero-rating, the Letter of Undertaking (LUT) and export conditions"
+    },
+    {
+      "id": "bu-india-gst-9",
+      "name": "GST and TDS in accounting software: Tally Prime and Zoho Books in practice"
+    }
+  ]
+}

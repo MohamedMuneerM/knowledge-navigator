@@ -1,0 +1,62 @@
+{
+  "id": "bu-india-business-environment",
+  "name": "Doing Business in India",
+  "category": "Entrepreneurship & Startups",
+  "level": 2,
+  "priority": "advanced",
+  "region": "IN",
+  "summary": "How doing business in India works in practice: the economy's structure, who regulates what, MSME and startup recognition, payment culture and selling to Indian SMEs.",
+  "prerequisites": [
+    "bu-introduction-to-business"
+  ],
+  "related": [
+    "bu-international-business",
+    "bu-small-business-management"
+  ],
+  "topics": [
+    {
+      "id": "bu-india-business-environment-1",
+      "name": "The structure of India's economy: sectors, MSMEs and the formal/informal divide"
+    },
+    {
+      "id": "bu-india-business-environment-2",
+      "name": "Who regulates what: central and state powers over business"
+    },
+    {
+      "id": "bu-india-business-environment-3",
+      "name": "India's regulators and where their rules live: RBI, SEBI, MCA, CBDT, CBIC/GSTN and labour departments"
+    },
+    {
+      "id": "bu-india-business-environment-4",
+      "name": "Udyam (MSME) registration and the MSME classification"
+    },
+    {
+      "id": "bu-india-business-environment-5",
+      "name": "Startup India: DPIIT recognition, who qualifies and what it unlocks"
+    },
+    {
+      "id": "bu-india-business-environment-6",
+      "name": "Business payment culture: delayed receivables, post-dated cheques and discount expectations"
+    },
+    {
+      "id": "bu-india-business-environment-7",
+      "name": "Selling to and negotiating with Indian SMEs and family-owned businesses"
+    },
+    {
+      "id": "bu-india-business-environment-8",
+      "name": "The SME business-software landscape: Tally and its add-ons, Zoho, Busy, Marg and spreadsheets"
+    },
+    {
+      "id": "bu-india-business-environment-9",
+      "name": "Channel partners in the SME market: CA firms, software resellers, hardware vendors and associations"
+    },
+    {
+      "id": "bu-india-business-environment-10",
+      "name": "Selling to government: GeM and public procurement"
+    },
+    {
+      "id": "bu-india-business-environment-11",
+      "name": "Business insurance: professional indemnity, cyber, property and group health cover"
+    }
+  ]
+}

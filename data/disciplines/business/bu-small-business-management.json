@@ -64,6 +64,18 @@
     {
       "id": "bu-small-business-management-13",
       "name": "Succession planning, selling or closing a business"
+    },
+    {
+      "id": "bu-small-business-management-14",
+      "name": "Paying the owners: salary, dividends, reimbursements and expense controls"
+    },
+    {
+      "id": "bu-small-business-management-15",
+      "name": "Business bank accounts, signing authority and payment approvals"
+    },
+    {
+      "id": "bu-small-business-management-16",
+      "name": "Company document management: shared drives, version control and a document register"
     }
   ]
 }

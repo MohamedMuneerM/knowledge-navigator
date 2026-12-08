@@ -1,0 +1,59 @@
+{
+  "id": "bu-erp-systems-implementation",
+  "name": "ERP Systems and Implementation",
+  "category": "Technology & Digital Business",
+  "level": 2,
+  "priority": "important",
+  "summary": "What an ERP system does inside a business and how one is put in: the shared data model, the core modules from sales to payroll, access control, implementation and the configure-or-customise decision.",
+  "prerequisites": [
+    "bu-management-information-systems",
+    "bu-bookkeeping-basics"
+  ],
+  "related": [
+    "bu-planning-inventory-management",
+    "bu-supply-chain-management",
+    "bu-digital-transformation"
+  ],
+  "topics": [
+    {
+      "id": "bu-erp-systems-implementation-1",
+      "name": "How ERP systems are built: modules, one shared data model and integration"
+    },
+    {
+      "id": "bu-erp-systems-implementation-2",
+      "name": "Master data: customers, items, vendors and the chart of accounts"
+    },
+    {
+      "id": "bu-erp-systems-implementation-3",
+      "name": "Role-based access, approval workflows and audit trails"
+    },
+    {
+      "id": "bu-erp-systems-implementation-4",
+      "name": "The sales cycle in an ERP: quotation, sales order, delivery, invoice and receipt"
+    },
+    {
+      "id": "bu-erp-systems-implementation-5",
+      "name": "The purchase cycle in an ERP: requisition, purchase order, goods receipt and bill matching"
+    },
+    {
+      "id": "bu-erp-systems-implementation-6",
+      "name": "Inventory and warehouse: items, stock ledgers, batches and valuation"
+    },
+    {
+      "id": "bu-erp-systems-implementation-7",
+      "name": "The finance module: ledgers, vouchers and period close"
+    },
+    {
+      "id": "bu-erp-systems-implementation-8",
+      "name": "HR, attendance and payroll modules"
+    },
+    {
+      "id": "bu-erp-systems-implementation-9",
+      "name": "ERP implementation: phases, change management, user training and adoption"
+    },
+    {
+      "id": "bu-erp-systems-implementation-10",
+      "name": "Configuration vs customisation: cost, upgrades and when to say no"
+    }
+  ]
+}

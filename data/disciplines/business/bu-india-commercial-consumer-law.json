@@ -1,0 +1,47 @@
+{
+  "id": "bu-india-commercial-consumer-law",
+  "name": "Contracts, Consumers and Getting Paid in India",
+  "category": "Law, Governance, Ethics & Sustainability",
+  "level": 2,
+  "priority": "advanced",
+  "region": "IN",
+  "summary": "The Indian law behind everyday commercial work: contracts and arbitration, executing and stamping agreements, getting paid, advertising and consumer protection, trademarks and anti-money-laundering basics.",
+  "prerequisites": [
+    "bu-business-law",
+    "bu-india-business-environment"
+  ],
+  "related": [
+    "bu-contract-commercial-law",
+    "mk-marketing-law-regulation"
+  ],
+  "topics": [
+    {
+      "id": "bu-india-commercial-consumer-law-1",
+      "name": "The Indian Contract Act 1872: what makes an agreement enforceable"
+    },
+    {
+      "id": "bu-india-commercial-consumer-law-2",
+      "name": "Executing agreements: state stamp duty and e-stamping, signatures and e-signatures under the IT Act"
+    },
+    {
+      "id": "bu-india-commercial-consumer-law-3",
+      "name": "Arbitration and dispute resolution under the Arbitration and Conciliation Act 1996"
+    },
+    {
+      "id": "bu-india-commercial-consumer-law-4",
+      "name": "Getting paid: legal notices, the MSMED Act's 45-day rule and MSME Samadhaan, and cheque dishonour under the Negotiable Instruments Act"
+    },
+    {
+      "id": "bu-india-commercial-consumer-law-5",
+      "name": "Advertising and consumer protection: the Consumer Protection Act 2019, CCPA guidelines and the ASCI code"
+    },
+    {
+      "id": "bu-india-commercial-consumer-law-6",
+      "name": "Registering a trademark in India"
+    },
+    {
+      "id": "bu-india-commercial-consumer-law-7",
+      "name": "Anti-money-laundering awareness: cash limits, third-party payments and basic KYC"
+    }
+  ]
+}

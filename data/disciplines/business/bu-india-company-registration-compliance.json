@@ -1,0 +1,59 @@
+{
+  "id": "bu-india-company-registration-compliance",
+  "name": "Registering and Running a Company in India",
+  "category": "Law, Governance, Ethics & Sustainability",
+  "level": 2,
+  "priority": "advanced",
+  "region": "IN",
+  "summary": "Setting up and running a registered business in India: choosing between proprietorship, partnership, LLP, One Person Company and private limited company, incorporation, directors, and the yearly compliance that follows.",
+  "prerequisites": [
+    "bu-legal-foundations-for-founders",
+    "bu-india-business-environment"
+  ],
+  "related": [
+    "bu-company-law",
+    "bu-corporate-governance"
+  ],
+  "topics": [
+    {
+      "id": "bu-india-company-registration-compliance-1",
+      "name": "India's company and LLP law: the MCA, the Companies Act 2013 and the LLP Act 2008"
+    },
+    {
+      "id": "bu-india-company-registration-compliance-2",
+      "name": "Business structures under Indian law: proprietorship, partnership, LLP, One Person Company and private limited company"
+    },
+    {
+      "id": "bu-india-company-registration-compliance-3",
+      "name": "Incorporating a company with SPICe+; incorporating an LLP and writing the LLP agreement"
+    },
+    {
+      "id": "bu-india-company-registration-compliance-4",
+      "name": "Memorandum and Articles of Association (MOA and AOA)"
+    },
+    {
+      "id": "bu-india-company-registration-compliance-5",
+      "name": "Director Identification Number (DIN) and Digital Signature Certificate (DSC)"
+    },
+    {
+      "id": "bu-india-company-registration-compliance-6",
+      "name": "Share capital under the Companies Act: authorised and paid-up capital, and beneficial ownership"
+    },
+    {
+      "id": "bu-india-company-registration-compliance-7",
+      "name": "Board meetings, general meetings, minutes and resolutions"
+    },
+    {
+      "id": "bu-india-company-registration-compliance-8",
+      "name": "Registered office, statutory registers and annual ROC filings"
+    },
+    {
+      "id": "bu-india-company-registration-compliance-9",
+      "name": "'Small company' status and its lighter compliance"
+    },
+    {
+      "id": "bu-india-company-registration-compliance-10",
+      "name": "Closing a business: strike-off, voluntary winding up and insolvency under the IBC"
+    }
+  ]
+}
